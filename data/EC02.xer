@@ -1,0 +1,1357 @@
+ERMHDR	24.12	2026-05-25	Project	ADMIN	eBM	dbxDatabaseNoName	Project Management	USD
+%T	COSTTYPE
+%F	cost_type_id	seq_num	cost_type
+%R	4	50000	Materials
+%R	478	10001	Equipment
+%T	CURRTYPE
+%F	curr_id	decimal_digit_cnt	curr_symbol	decimal_symbol	digit_group_symbol	pos_curr_fmt_type	neg_curr_fmt_type	curr_type	curr_short_name	group_digit_cnt	base_exch_rate
+%R	1	2	$	.	,	#1.1	(#1.1)	US Dollar	USD	3	1
+%R	13	2	¡Ì	.	,	#1.1	(#1.1)	Pound Sterling	GBP	3	0.618603
+%R	14	2	¡Í	.	,	#1.1	(#1.1)	Japanese Yen	JPY	3	91.2708
+%R	15	2	¢æ	.	,	#1.1	(#1.1)	Euro	EUR	3	0.689711
+%R	16	2	¡Í	.	,	#1.1	(#1.1)	Chinese Yuan Renminbi	CNY	3	6.82502
+%R	17	2	$	.	,	#1.1	(#1.1)	Canadian Dollar	CAD	3	1.03757
+%R	18	2	RUB	.	,	#1.1	(#1.1)	Russian Ruble	RUB	3	0.033948
+%R	19	2	$	.	,	#1.1	(#1.1)	Argentine Peso	ARS	3	3.79109
+%R	20	2	$b	.	,	#1.1	(#1.1)	Bolivian Boliviano	BOB	3	7.5708
+%R	21	2	R$	.	,	#1.1	(#1.1)	Brazilian Real	BRL	3	1.7665
+%R	22	2	$	.	,	#1.1	(#1.1)	Chilean Peso	CLP	3	507.58
+%R	23	2	$	.	,	#1.1	(#1.1)	Columbian Peso	COP	3	1957.74
+%R	24	2	$	.	,	#1.1	(#1.1)	Guyanese Dollar	GYD	3	202.95
+%R	25	2	Gs	.	,	#1.1	(#1.1)	Paraguayan Guarani	PYG	3	4640
+%R	26	2	S/.	.	,	#1.1	(#1.1)	Peruvian Nuevo Sol	PEN	3	2.7244
+%R	27	2	$	.	,	#1.1	(#1.1)	Surinamese Dollar	SRD	3	2.8
+%R	28	2	Bs	.	,	#1.1	(#1.1)	Venezuelan Bolivar Fuerto	VEF	3	2.1446
+%R	29	2	$U	.	,	#1.1	(#1.1)	Uruguayan Peso	UYU	3	21.247
+%R	30	2	£Ü	.	,	#1.1	(#1.1)	Korean Won	KRW	3	924.743
+%T	DOCCATG
+%F	doc_catg_id	seq_num	doc_catg_name
+%R	17	1000	Detailed Design Specifications
+%R	155	7	General Documents
+%R	157	15	Regulatory/Compliance
+%T	FINTMPL
+%F	fintmpl_id	fintmpl_name	default_flag
+%R	1	Calendar	Y
+%T	MEMOTYPE
+%F	memo_type_id	seq_num	eps_flag	proj_flag	wbs_flag	task_flag	memo_type
+%R	23	2500	Y	Y	Y	Y	Anticipated Problems
+%R	72	60000	N	Y	Y	Y	Description
+%R	123	1628	N	Y	Y	Y	Executive Feedback
+%R	477	2901	N	N	Y	N	WBS Description
+%R	628	501	Y	Y	Y	Y	Corrective Actions
+%T	OBS
+%F	obs_id	parent_obs_id	guid	seq_num	obs_name	obs_descr
+%R	540			0	Enterprise	<html>  <head>      </head>  <body bgcolor=""#ffffff"">    Enterprise  </body></html>
+%R	636	540	/vImPk4L1hGwBAAGKXDliR	0	E&C	<html>  <head>      </head>  <body>    Engineering and Construction  </body></html>
+%T	PCATTYPE
+%F	proj_catg_type_id	seq_num	proj_catg_short_len	proj_catg_type	export_flag
+%R	11	100	11	Priority	
+%R	13	900	7	Project Manager	
+%R	44	1200	20	Sponsor	
+%R	45	600	7	Risk Rating	
+%R	54	5800	20	Project Type	
+%R	84	2500	11	Project Status	
+%R	101	1400	7	Estimated Project Size	
+%R	117	200	20	Strategic Rating	
+%R	118	300	20	Financial Rating	
+%R	119	400	20	Technology Rating	
+%R	120	500	20	Resource Rating	
+%R	167	3900	20	Current Phase	
+%R	200	6500	20	Strategic Objective	
+%R	227	8301	20	Location	
+%R	236	8601	20	Business Segment	
+%R	237	8701	20	Business Process	
+%T	RCATTYPE
+%F	rsrc_catg_type_id	seq_num	rsrc_catg_short_len	rsrc_catg_type	export_flag
+%R	10	40000	20	Location	
+%R	15	50001	20	Classification	
+%R	85	50101	20	Plant	
+%R	104	20000	16	Department	
+%T	UDFTYPE
+%F	udf_type_id	table_name	udf_type_name	udf_type_label	logical_data_type	super_flag	indicator_expression	summary_indicator_expression	export_flag
+%R	129	PROJECT	user_field_129	Schedule Status	FT_STATICTYPE	N			
+%R	130	PROJECT	user_field_130	Cost Status	FT_STATICTYPE	N			
+%R	131	PROJECT	user_field_131	Scope Status	FT_STATICTYPE	N			
+%R	132	PROJECT	user_field_132	Quality	FT_STATICTYPE	N			
+%R	135	PROJECT	user_field_135	Overall Status	FT_STATICTYPE	N			
+%R	161	PROJECT	user_field_161	Risk Assessment	FT_STATICTYPE	N			
+%R	462	PROJECT	user_field_462	Safety	FT_STATICTYPE	N			
+%R	463	PROJECT	user_field_463	Change	FT_STATICTYPE	N			
+%T	ACCOUNT
+%F	acct_id	parent_acct_id	acct_seq_num	acct_name	acct_short_name	acct_descr
+%R	690		62810	00800	00800	
+%T	FINDATES
+%F	fin_dates_id	fintmpl_id	fin_dates_name	start_date	end_date
+%R	202	1	2011-04-01	2011-04-01 00:00	2011-04-30 00:00
+%R	203	1	2011-03-01	2011-03-01 00:00	2011-03-31 00:00
+%R	204	1	2011-02-01	2011-02-01 00:00	2011-02-28 00:00
+%R	205	1	2011-01-01	2011-01-01 00:00	2011-01-31 00:00
+%R	206	1	2010-12-01	2010-12-01 00:00	2010-12-31 00:00
+%R	207	1	2010-11-01	2010-11-01 00:00	2010-11-30 00:00
+%R	208	1	2010-10-01	2010-10-01 00:00	2010-10-31 00:00
+%R	209	1	2010-09-01	2010-09-01 00:00	2010-09-30 00:00
+%T	PCATVAL
+%F	proj_catg_id	proj_catg_type_id	seq_num	proj_catg_short_name	parent_proj_catg_id	proj_catg_name
+%R	34	13	2	Chen		Thomas Chen
+%R	106	44	202	Wong		James Wong
+%R	243	84	200	In Process		In Process
+%R	356	101	1	Major		Major Project - >=$500k & <$2mil
+%R	401	11	0	1 Mandatory		1 Mandatory
+%R	406	45	4	040		040
+%R	534	118	400	5 NPV over $2M		5 NPV over $2M
+%R	536	119	300	2 Status Quo		2 Status Quo
+%R	541	120	1	4 Able to Shift		4 Able to Shift
+%R	546	117	300	3 Strong Alignment		3 Strong Alignment
+%R	806	167	400	Development		Development
+%R	887	200	100	Rev Growth		Revenue Growth
+%R	1036	227	400	China		China
+%R	1190	237	1	Construction		Construction
+%R	1191	236	1	1004050		Commercial Construction
+%R	1192	54	400	CapConst		Capital Construction
+%T	RCATVAL
+%F	rsrc_catg_id	rsrc_catg_type_id	seq_num	rsrc_catg_short_name	rsrc_catg_name	parent_rsrc_catg_id
+%R	11	10	160000	Latin America	Latin America	
+%R	12	10	90000	North America	North America	
+%R	13	10	160006	China	China	
+%R	16	10	160001	Brazil	Brazil	
+%R	50	15	250000	FTIC	Full Time Individual Contributor	
+%R	271	10	200001	Australia	Australia	
+%R	621	85	380000	Plant A	Plant A	
+%R	622	85	390000	Plant B	Plant B	
+%R	623	85	400000	Plant C	Plant C	
+%R	624	85	410000	Plant D	Plant D	
+%R	625	85	420000	Plant E	Plant E	
+%R	759	104	800	FAC	Facilities	
+%R	761	104	1000	OPS	Operations	
+%R	763	104	901	CONST	Construction	
+%R	764	15	240001	FTTrade	Trades	
+%T	ROLES
+%F	role_id	parent_role_id	seq_num	role_name	role_short_name	pobs_id	def_cost_qty_link_flag	cost_qty_type	role_descr	last_checksum
+%R	1165		2	E&C Roles	E&C		Y	QT_Hour		
+%R	1166	1165	201	Engineer	Engr		Y	QT_Hour	<HTML><BODY></BODY></HTML>	
+%R	1168	1165	301	E&C Shared Services	E&C Shared		Y	QT_Hour		
+%R	1170	1168	202	Accounting	Accounting		Y	QT_Hour		
+%R	1171	1166	100	Electrical Engineer	EE		Y	QT_Hour	<HTML><BODY></BODY></HTML>	
+%R	1172	1166	200	Mechanical Engineer	ME		Y	QT_Hour	<HTML><BODY></BODY></HTML>	
+%R	1174	1165	5	Management	Manage		Y	QT_Hour		
+%R	1175	1165	3	Civil/Structural Crews	Civil/Structural		Y	QT_Hour	<HTML><BODY></BODY></HTML>	
+%R	1320	1165	4	Foreman	Foreman		Y	QT_Hour	<HTML><BODY></BODY></HTML>	
+%R	1567	1165	0	Trades	Trades		Y	QT_Hour		
+%T	PROJECT
+%F	proj_id	fy_start_month_num	rsrc_self_add_flag	allow_complete_flag	rsrc_multi_assign_flag	checkout_flag	project_flag	step_complete_flag	cost_qty_recalc_flag	batch_sum_flag	name_sep_char	def_complete_pct_type	proj_short_name	acct_id	orig_proj_id	source_proj_id	base_type_id	clndr_id	sum_base_proj_id	task_code_base	task_code_step	priority_num	wbs_max_sum_level	strgy_priority_num	last_checksum	critical_drtn_hr_cnt	def_cost_per_qty	last_recalc_date	plan_start_date	plan_end_date	scd_end_date	add_date	last_tasksum_date	fcst_start_date	def_duration_type	task_code_prefix	guid	def_qty_type	add_by_name	web_local_root_path	proj_url	def_rate_type	add_act_remain_flag	act_this_per_link_flag	def_task_type	act_pct_link_flag	critical_path_type	task_code_prefix_flag	def_rollup_dates_flag	use_project_baseline_flag	rem_target_link_flag	reset_planned_flag	allow_neg_act_flag	sum_assign_level	last_fin_dates_id	fintmpl_id	last_baseline_update_date	cr_external_key	apply_actuals_date	location_id	last_schedule_date	loaded_scope_level	export_flag	new_fin_dates_id	baselines_to_export	baseline_names_to_export	next_data_date	close_period_flag	sum_refresh_date	trsrcsum_loaded	sumtask_loaded
+%R	3940	1	Y	Y	Y	N	Y	Y	Y	Y	.	CP_Drtn	EC00515					5829	4502	1000	10	10	0	100		0	100.0000	2011-05-01 08:00	2010-11-01 00:00		2013-07-03 08:53	2010-02-02 10:10	2010-10-07 14:29		DT_FixedDUR2	EC	rEECLMKNOUGBMRatb96odw	QT_Hour	admin1			COST_PER_QTY	N	Y	TT_Task	N	CT_TotFloat	Y	Y	Y	Y	N	N	SL_Taskrsrc	202	1			2010-03-31 07:40			1							2010-10-07 14:29		
+%R	4357	1	Y	Y	Y	N	Y	Y	N	Y	.	CP_Drtn	EC00530					5829		1000	10	10	0	100		0	100.0000	2011-07-01 00:00	2011-07-01 00:00		2013-10-17 13:05	2010-02-08 14:28	2010-10-07 14:29		DT_FixedDUR2	EC	XH/O3562SqWF1LTS5EZ1kg	QT_Hour	admin1			COST_PER_QTY	N	Y	TT_Task	N	CT_TotFloat	Y	Y	Y	Y	N	N	SL_Taskrsrc		1						1							2010-10-07 14:29		
+%R	4366	1	Y	Y	Y	N	Y	Y	Y	Y	.	CP_Drtn	EC00501					5829	4416	1000	10	10	0	100		0	100.0000	2011-05-01 08:00	2010-09-01 00:00		2013-01-11 13:35	2010-02-08 14:59	2010-10-07 14:29		DT_FixedDUR2	EC	j7cEOtdjQ3COIchaK/8mxA	QT_Hour	admin1			COST_PER_QTY	N	Y	TT_Task	N	CT_TotFloat	Y	Y	Y	Y	N	N	SL_Taskrsrc	202	1			2010-03-31 07:40			7	Y						2010-10-07 14:29		
+%R	4515	1	Y	Y	Y	N	Y	Y	Y	Y	.	CP_Drtn	EC00515-1					5829		1000	10	10	0	100		0	100.0000	2011-05-01 08:00	2010-11-01 00:00		2013-07-03 08:53	2025-09-10 17:30			DT_FixedDUR2	EC	r70mEop/Q0+nc3wVwANS3g	QT_Hour	ADMIN			COST_PER_QTY	N	Y	TT_Task	N	CT_TotFloat	Y	Y	Y	Y	N	N	SL_Taskrsrc	202	1						1							1899-12-30 00:00		
+%T	ROLERATE
+%F	role_rate_id	role_id	cost_per_qty	cost_per_qty2	cost_per_qty3	cost_per_qty4	cost_per_qty5	start_date	max_qty_per_hr
+%R	340	1171	225.0000					2020-01-01 12:00	0
+%R	341	1172	325.0000					2020-01-01 12:00	0
+%R	342	1174	185.0000					2020-01-01 12:00	0
+%R	344	1170	150.0000					2020-01-01 12:00	0
+%R	346	1175						2020-01-01 12:00	0
+%R	494	1320	100.0000					2020-01-01 12:00	0
+%R	746	1567						2020-01-01 12:00	0
+%T	APPLYACTOPTIONS
+%F	proj_id	respect_duration_type
+%R	4366	N
+%T	CALENDAR
+%F	clndr_id	default_flag	clndr_name	proj_id	base_clndr_id	last_chng_date	clndr_type	day_hr_cnt	week_hr_cnt	month_hr_cnt	year_hr_cnt	rsrc_private	clndr_data
+%R	178	Y	Corporate - Standard Full Time			2000-05-23 16:14	CA_Base	8	40	172	2000	N	(0||CalendarData()((0||DaysOfWeek()((0||1()())(0||2()((0||0(f|16:00|s|08:00)())))(0||3()((0||0(f|16:00|s|08:00)())))(0||4()((0||0(f|16:00|s|08:00)())))(0||5()((0||0(f|16:00|s|08:00)())))(0||6()((0||0(f|16:00|s|08:00)())))(0||7()())))(0||Exceptions()((0||0(d|41519)())(0||1(d|41155)())(0||2(d|40364)())(0||3(d|40910)())(0||4(d|41633)())(0||5(d|41094)())(0||6(d|40427)())(0||7(d|40536)())(0||8(d|41235)())(0||9(d|40179)())(0||10(d|40903)())(0||11(d|40543)())(0||12(d|40791)())(0||13(d|41421)())(0||14(d|40728)())(0||15(d|41275)())(0||16(d|41606)())(0||17(d|40329)())(0||18(d|41459)())(0||19(d|40871)())(0||20(d|40507)())(0||21(d|41057)())(0||22(d|40693)())(0||23(d|41268)())))))
+%R	5829	N	Trades -  5 Day Workweek			2000-04-26 14:11	CA_Base	8	40	172	2000	N	(0||CalendarData()((0||DaysOfWeek()((0||1()())(0||2()((0||0(f|12:00|s|08:00)())(0||1(f|17:00|s|13:00)())))(0||3()((0||0(f|12:00|s|08:00)())(0||1(f|17:00|s|13:00)())))(0||4()((0||0(f|12:00|s|08:00)())(0||1(f|17:00|s|13:00)())))(0||5()((0||0(f|12:00|s|08:00)())(0||1(f|17:00|s|13:00)())))(0||6()((0||0(f|12:00|s|08:00)())(0||1(f|17:00|s|13:00)())))(0||7()())))(0||Exceptions()((0||0(d|41275)())(0||1(d|41606)())(0||2(d|40329)())(0||3(d|41519)())(0||4(d|40910)())(0||5(d|41155)())(0||6(d|41633)())(0||7(d|40364)())(0||8(d|41094)())(0||9(d|41459)())(0||10(d|40427)())(0||11(d|40536)())(0||12(d|41235)())(0||13(d|40871)())(0||14(d|40179)())(0||15(d|40903)())(0||16(d|40507)())(0||17(d|41057)())(0||18(d|40693)())(0||19(d|40543)())(0||20(d|41268)())(0||21(d|40791)())(0||22(d|41421)())(0||23(d|40728)())))))
+%R	6509	N	Office Building Addition Calendar 1	4366		2000-05-12 16:53	CA_Project	8	40	172	2000	N	(0||CalendarData()(  (0||DaysOfWeek()(    (0||1()())    (0||2()(      (0||0(s|08:00|f|12:00)())      (0||1(s|13:00|f|17:00)())))    (0||3()(      (0||0(s|08:00|f|12:00)())      (0||1(s|13:00|f|17:00)())))    (0||4()(      (0||0(s|08:00|f|12:00)())      (0||1(s|13:00|f|17:00)())))    (0||5()(      (0||0(s|08:00|f|12:00)())      (0||1(s|13:00|f|17:00)())))    (0||6()(      (0||0(s|08:00|f|12:00)())      (0||1(s|13:00|f|17:00)())))    (0||7()())))  (0||Exceptions()())))
+%R	6565	N	Carpenters Shared 5x8		178	2000-05-23 16:14	CA_Rsrc	8	40	172	2000	N	(0||CalendarData()((0||DaysOfWeek()((0||1()())(0||2()((0||0(f|16:00|s|08:00)())))(0||3()((0||0(f|16:00|s|08:00)())))(0||4()((0||0(f|16:00|s|08:00)())))(0||5()((0||0(f|16:00|s|08:00)())))(0||6()((0||0(f|16:00|s|08:00)())))(0||7()())))(0||Exceptions()((0||0(d|41519)())(0||1(d|41155)())(0||2(d|40364)())(0||3(d|40910)())(0||4(d|41633)())(0||5(d|41094)())(0||6(d|40427)())(0||7(d|40536)())(0||8(d|41235)())(0||9(d|40179)())(0||10(d|40903)())(0||11(d|40543)())(0||12(d|40791)())(0||13(d|41421)())(0||14(d|40728)())(0||15(d|41275)())(0||16(d|41606)())(0||17(d|40329)())(0||18(d|41459)())(0||19(d|40871)())(0||20(d|40507)())(0||21(d|41057)())(0||22(d|40693)())(0||23(d|41268)())))))
+%T	DOCUMENT
+%F	doc_id	doc_seq_num	deliv_flag	doc_name	parent_doc_id	proj_id	doc_status_id	doc_catg_id	doc_date	version_name	guid	tmpl_guid	doc_short_name	author_name	private_loc	public_loc	doc_mgmt_type	cr_external_doc_key	doc_content
+%R	20028	0	N	OSHA Regulations		4366		157	2003-02-28 00:00	1.0	WA/TAiqTRDaB6hNJ7QiT7Q					C:\Program Files\Primavera P3ec for Construction\Project Manager\Documents\OSHA Regulations.doc	DM_Local		
+%R	20029	100	N	Design		4366		17	2003-02-28 00:00	1.0	cPd/44SkS3CvmgSAlzu2JQ					C:\Program Files\Primavera P3ec for Construction\Project Manager\Documents\design.bmp	DM_Local		
+%R	20030	200	N	Detailed Design Specification		4366		17	2003-02-28 00:00	1.0	pEtb6aEtSAmHUGb2Donyyg					C:\Program Files\Primavera\Documents\Detail Design Specification.doc	DM_Local		
+%R	20031	300	N	Steel Frame		4366		155	2003-02-28 00:00	1.0	o8Hw7BYCSKSKLFa5s1+g7g					C:\Program Files\Primavera\Documents\Steel Frame.bmp	DM_Local		
+%R	20032	400	N	Machinery		4366		155	2003-02-28 00:00	1.0	ruS55rLuTn2Cvfd0F5oD/w					C:\Program Files\Primavera\Documents\Machinery.bmp	DM_Local		
+%T	PROJPCAT
+%F	proj_id	proj_catg_type_id	proj_catg_id
+%R	4366	11	401
+%R	4366	13	34
+%R	4366	44	106
+%R	4366	45	406
+%R	4366	54	1192
+%R	4366	84	243
+%R	4366	101	356
+%R	4366	117	546
+%R	4366	118	534
+%R	4366	119	536
+%R	4366	120	541
+%R	4366	167	806
+%R	4366	200	887
+%R	4366	227	1036
+%R	4366	236	1191
+%R	4366	237	1190
+%T	SCHEDOPTIONS
+%F	schedoptions_id	proj_id	sched_outer_depend_type	sched_open_critical_flag	sched_lag_early_start_flag	sched_retained_logic	sched_setplantoforecast	sched_float_type	sched_calendar_on_relationship_lag	sched_use_expect_end_flag	sched_progress_override	level_float_thrs_cnt	level_outer_assign_flag	level_outer_assign_priority	level_over_alloc_pct	level_within_float_flag	level_keep_sched_date_flag	level_all_rsrc_flag	sched_use_project_end_date_for_float	enable_multiple_longest_path_calc	limit_multiple_longest_path_calc	max_multiple_longest_path	use_total_float_multiple_longest_paths	key_activity_for_multiple_longest_paths	LevelPriorityList
+%R	1	4366	SD_Both	N	Y	Y	N	FT_FF	rcal_Successor	Y	N	0	N	5	25	N	Y	Y	Y	Y	Y	10	Y		priority_type,ASC_BY_FIELD/ASC
+%T	PROJWBS
+%F	wbs_id	proj_id	obs_id	seq_num	est_wt	proj_node_flag	sum_data_flag	status_code	wbs_short_name	wbs_name	phase_id	parent_wbs_id	ev_user_pct	ev_etc_user_value	orig_cost	indep_remain_total_cost	ann_dscnt_rate_pct	dscnt_period_type	indep_remain_work_qty	anticip_start_date	anticip_end_date	ev_compute_type	ev_etc_compute_type	guid	tmpl_guid	plan_open_state
+%R	23664	3940	636	1	1	Y	N	WS_Open	EC00515	City Center Office Building Addition		22417	6	0.88	830000.0000	0.0000	10	Month	0			EC_Cmp_pct	EE_PF_cpi	TIWiIvqRfkustj0TvJBNSg		
+%R	23665	3940	636	3	1	N	N	WS_Open	Mechanicals	Mechanical/Electrical Systems		23664	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	qxD/g9fy0kWH+IjIInsl5A		
+%R	23666	3940	636	5	1	N	N	WS_Open	Ex-Finish	Exterior Finishes		23664	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	n3Edu8M8qEWrW9Ot1BUUcg		
+%R	23667	3940	636	7	1	N	N	WS_Open	Int-Finish	Interior Finishes		23664	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	6rVBq2mqlEydu6kMmn5eBw		
+%R	23668	3940	636	0	1	N	N	WS_Open	D&E	Design and Engineering		23664	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	Xbt5lw9M00GH98HLka/kzw		
+%R	23669	3940	636	1	1	N	N	WS_Open	Found	Foundation		23664	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	LgNp8ftoikWmA0XcrAhfDA		
+%R	23670	3940	636	2	1	N	N	WS_Open	Structure	Structure		23664	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	wY51qLlwlUGkclxhFFBqiQ		
+%R	23671	3940	636	512	1	N	N	WS_Open	Fixtures	Plumbing and Lighting Fixtures		23667	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	J76U+JkQOESQncYd+FUeig		
+%R	23672	3940	636	514	1	N	N	WS_Open	Win	Doors and Windows		23666	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	4gMRIGyd4E++AsLQgLZYug		
+%R	23673	3940	636	513	1	N	N	WS_Open	Coverings	Floor and Carpeting		23667	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	ja3oaF38o0yLSF+rUutTZA		
+%R	23674	3940	636	515	1	N	N	WS_Open	Paint	Paint		23667	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	vMVjVuAUckW7QQdGfzIb/A		
+%R	23675	3940	636	514	1	N	N	WS_Open	Carp	Carpentry		23667	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	IrxjPgtj6kOFopx7XUJGBg		
+%R	23676	3940	636	513	1	N	N	WS_Open	HVAC	HVAC		23665	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	VIdhWDHCFEqcWbdK6YMzJw		
+%R	23677	3940	636	512	1	N	N	WS_Open	Lifts	Elevator		23665	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	BArOM4pJI0SL94suvIijmw		
+%R	23678	3940	636	514	1	N	N	WS_Open	Systems	Plumbing and Electrical		23665	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	iS4bfb9iIEGtuLSjVaJHmA		
+%R	23679	3940	636	513	1	N	N	WS_Open	Roof	Roof		23666	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	C3w0wQMU10WnmivbpLHU4Q		
+%R	23680	3940	636	512	1	N	N	WS_Open	Brick	Brick		23666	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	xq8wbagLaEy4Zpa2XNG32A		
+%R	24523	4357	636	3	1	Y	Y	WS_Open	EC00530	Nesbid Building Expansion		22417	6	0.88	830000.0000	0.0000	10	Month	0			EC_Cmp_pct	EE_PF_cpi	WLWVOlQzQyyR41c0gaL/1Q		
+%R	24524	4357	636	3	1	N	Y	WS_Open	Mechanicals	Mechanical/Electrical Systems		24523	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	rqaul2eUQU6yxhnZlFEwCg		
+%R	24525	4357	636	513	1	N	Y	WS_Open	HVAC	HVAC		24524	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	lnNAl+G9Rbq50EGSLjSzrA		
+%R	24526	4357	636	512	1	N	Y	WS_Open	Lifts	Elevator		24524	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	NARKJE2KQoyqPNMLEd0q3A		
+%R	24527	4357	636	514	1	N	Y	WS_Open	Systems	Plumbing and Electrical		24524	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	1n4zi0BkQTysVvGOS+30pA		
+%R	24528	4357	636	5	1	N	Y	WS_Open	Ex-Finish	Exterior Finishes		24523	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	PTeOkoaCQTmgSH+pkN53vA		
+%R	24529	4357	636	514	1	N	Y	WS_Open	Win	Doors and Windows		24528	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	X1fTkXuEQvSx150aW8tpxg		
+%R	24530	4357	636	513	1	N	Y	WS_Open	Roof	Roof		24528	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	M8CmI6TuSuOmjZxRLaQx9w		
+%R	24531	4357	636	512	1	N	Y	WS_Open	Brick	Brick		24528	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	bmE8Yzj+ThuFYTJxtlSTSg		
+%R	24532	4357	636	7	1	N	Y	WS_Open	Int-Finish	Interior Finishes		24523	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	rDanXKHNQNCy6E1sRq+ajg		
+%R	24533	4357	636	512	1	N	Y	WS_Open	Fixtures	Plumbing and Lighting Fixtures		24532	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	FCWW8iXyRAqyIr7KmjIgcQ		
+%R	24534	4357	636	513	1	N	Y	WS_Open	Coverings	Floor and Carpeting		24532	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	st/JXlJeQEGSFfEMdKL2XA		
+%R	24535	4357	636	515	1	N	Y	WS_Open	Paint	Paint		24532	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	wsauJegbQf+hURNLY4c9yw		
+%R	24536	4357	636	514	1	N	Y	WS_Open	Carp	Carpentry		24532	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	is+4Mp4BRdWNrP/EE5Ak0w		
+%R	24537	4357	636	0	1	N	Y	WS_Open	D&E	Design and Engineering		24523	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	4h5ptWF6TwiDbQ5svIYMVg		
+%R	24538	4357	636	1	1	N	Y	WS_Open	Found	Foundation		24523	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	2oehHTkGTpeT0cWcdkT1+w		
+%R	24539	4357	636	2	1	N	Y	WS_Open	Structure	Structure		24523	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	rvUe7V5WTIaidxGiPaHovQ		
+%R	24628	4366	636	4	1	Y	Y	WS_Open	EC00501	Haitang Corporate Park		22417	6	0.88	830000.0000	0.0000	10	Month	0			EC_Cmp_pct	EE_PF_cpi	D1ih8vwtQMiyfAjD2LmlrQ		
+%R	24629	4366	636	3	1	N	Y	WS_Open	Mechanicals	Mechanical/Electrical Systems		24628	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	s/nfejDYTCSZHKdgZKZjWA		
+%R	24630	4366	636	513	1	N	Y	WS_Open	HVAC	HVAC		24629	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	GC5IFngGQ1GIb52SmJ/low		
+%R	24631	4366	636	512	1	N	Y	WS_Open	Lifts	Elevator		24629	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	CznBcSlsQByF1+gtn/EQGQ		
+%R	24632	4366	636	514	1	N	Y	WS_Open	Systems	Plumbing and Electrical		24629	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	yOf0U5KPT9iy9NGW/HJzEg		
+%R	24633	4366	636	5	1	N	Y	WS_Open	Ex-Finish	Exterior Finishes		24628	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	JF5uJ2u1Tk+mJQTWGWiEZg		
+%R	24634	4366	636	514	1	N	Y	WS_Open	Win	Doors and Windows		24633	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	hsLjO6lgSZqPnyNoLHTwhg		
+%R	24635	4366	636	513	1	N	Y	WS_Open	Roof	Roof		24633	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	Nyw/snBOTQieinkHtes+sQ		
+%R	24636	4366	636	512	1	N	Y	WS_Open	Brick	Brick		24633	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	XEt+A5BLSZuQmEWskIYnLw		
+%R	24637	4366	636	7	1	N	Y	WS_Open	Int-Finish	Interior Finishes		24628	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	SUskh42HRbK8tRhILDe4Lg		
+%R	24638	4366	636	512	1	N	Y	WS_Open	Fixtures	Plumbing and Lighting Fixtures		24637	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	oFHeo4qIR7eQJ6JeA6IWow		
+%R	24639	4366	636	513	1	N	Y	WS_Open	Coverings	Floor and Carpeting		24637	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	//gjAmWpSmeii1xZbKXtEA		
+%R	24640	4366	636	515	1	N	Y	WS_Open	Paint	Paint		24637	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	Yp64q09TTeGH3/EiLKne1A		
+%R	24641	4366	636	514	1	N	Y	WS_Open	Carp	Carpentry		24637	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	T3isdrsVRjS0ab4PHYM8jA		
+%R	24642	4366	636	0	1	N	Y	WS_Open	D&E	Design and Engineering		24628	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	YbRA4/U8SvebqV1381hBFg		
+%R	24643	4366	636	1	1	N	Y	WS_Open	Found	Foundation		24628	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	eL+J1WFERC6z/o6iB65rMQ		
+%R	24644	4366	636	2	1	N	Y	WS_Open	Structure	Structure		24628	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	Y4Im4Fu8QQKk3xV9p3mneQ		
+%R	31490	4515	636	2	1	Y	N	WS_Open	EC00515-1	City Center Office Building Addition		22417	6	0.88	830000.0000	0.0000	10	Month	0			EC_Cmp_pct	EE_PF_cpi	zhfczOXOgEOcxvZJAIWG7A		
+%R	31491	4515	636	3	1	N	N	WS_Open	Mechanicals	Mechanical/Electrical Systems		31490	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	XJNpgU1f7U6lMfG8jlmOYg		
+%R	31492	4515	636	5	1	N	N	WS_Open	Ex-Finish	Exterior Finishes		31490	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	3r1Qk2y7c0unKMxTxC0uJQ		
+%R	31493	4515	636	7	1	N	N	WS_Open	Int-Finish	Interior Finishes		31490	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	getiU1PCMU2vymby/6ZMKA		
+%R	31494	4515	636	0	1	N	N	WS_Open	D&E	Design and Engineering		31490	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	pTW8FpW0gUaOA/T6fnkvYQ		
+%R	31495	4515	636	1	1	N	N	WS_Open	Found	Foundation		31490	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	PgXV/GANjEuJPNmZ7fu0lQ		
+%R	31496	4515	636	2	1	N	N	WS_Open	Structure	Structure		31490	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	nXfHxhnHa0GHY/+gdPEFhg		
+%R	31497	4515	636	512	1	N	N	WS_Open	Fixtures	Plumbing and Lighting Fixtures		31493	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	TpKkwGsAf02mQkUhGVV7UA		
+%R	31498	4515	636	514	1	N	N	WS_Open	Win	Doors and Windows		31492	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	zqVhcIRRqU2fp36hFjZ2Lg		
+%R	31499	4515	636	513	1	N	N	WS_Open	Coverings	Floor and Carpeting		31493	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	ca6b7CaVbkCOlncfPNujjA		
+%R	31500	4515	636	515	1	N	N	WS_Open	Paint	Paint		31493	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	w72N/rxh402qC01Yo0rPKA		
+%R	31501	4515	636	514	1	N	N	WS_Open	Carp	Carpentry		31493	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	8Cguflfi/kOrZoe7cQiJlA		
+%R	31502	4515	636	513	1	N	N	WS_Open	HVAC	HVAC		31491	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	G1Q0n4FcKEq20PuWfgPxWg		
+%R	31503	4515	636	512	1	N	N	WS_Open	Lifts	Elevator		31491	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	a8iMSJubFk+STo1WCcoDJQ		
+%R	31504	4515	636	514	1	N	N	WS_Open	Systems	Plumbing and Electrical		31491	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	Vp61w0jEpECizWHUPLf5xw		
+%R	31505	4515	636	513	1	N	N	WS_Open	Roof	Roof		31492	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	VgnrdNb9okuqWhDfbYu64A		
+%R	31506	4515	636	512	1	N	N	WS_Open	Brick	Brick		31492	6	0.88	0.0000	0.0000			0			EC_Cmp_pct	EE_PF_cpi	Bgy72vYH1UCXgnJ2DV9aPA		
+%T	RSRC
+%F	rsrc_id	parent_rsrc_id	clndr_id	role_id	shift_id	user_id	pobs_id	guid	rsrc_seq_num	email_addr	employee_code	office_phone	other_phone	rsrc_name	rsrc_short_name	rsrc_title_name	def_qty_per_hr	cost_qty_type	ot_factor	active_flag	auto_compute_act_flag	def_cost_qty_link_flag	ot_flag	curr_id	unit_id	rsrc_type	location_id	rsrc_notes	load_tasks_flag	level_flag	last_checksum
+%R	6576	6571	5829					EZqFz32Q9kOZBQZWgE1T7w	204					Trades	Trades		1	QT_Hour		Y	N	Y	N	1		RT_Labor					
+%R	6578	6571	5829					IMxGPH9ynk+0/vqsGxuw7A	707					Purchasing Department	Purchasing		1	QT_Hour		Y	Y	Y	N	1		RT_Labor					
+%R	6579	6571	5829					310cEC+yG0Ce61KRV2idaw	708					Engineering Department	Engineering		1	QT_Hour		Y	Y	Y	N	1		RT_Labor					
+%R	6583	6576	5829	1567				ff1VEhEzNkCJ8LqhPRr2mA	1301					Elevator Installer	Elev Inst		1	QT_Hour		Y	Y	Y	N	1		RT_Labor					
+%R	6585	6576	5829	1567				aJ0j7wgG7Ua/bNcO6VTKvg	3					Electrician	Elec		1	QT_Hour		Y	Y	Y	N	1		RT_Labor					
+%R	6587	6576	5829	1567				E9llpAkDaUWJczuLxWmwKw	201					Floor and Carpet Layer	Floor		1	QT_Hour		Y	Y	Y	N	1		RT_Labor					
+%R	6588	6576	5829	1567				1g9DUxkNukC1bLz9/1xUXQ	2					Operator	Operator			QT_Hour		Y	Y	Y	Y	1		RT_Labor					
+%R	6590	6576	5829	1567				sBK+qLlfWk+AAZ7Ge+WHhg	601					Plumber	Plumb		1	QT_Hour		Y	Y	Y	N	1		RT_Labor					
+%R	6591	6576	6565	1567				/aPkMBpmE0mQgpf0XtkfQg	901					Finish Carpenter	FCarp		1	QT_Hour		Y	Y	Y	N	1		RT_Labor					
+%R	6592	6576	6565	1567				44z9G3xOHUqRBFZaLsOFcw	801					Rough Carpenter	RCarp		1	QT_Hour		Y	Y	Y	N	1		RT_Labor					
+%R	6593	6576	6565	1567				kOWaf71byU+lNe+frpSq1w	401					Laborer-Construction	GenLabor		1	QT_Hour		Y	Y	Y	N	1		RT_Labor					
+%R	6595	6576	5829	1567				bQh4gIjny0q+ThoB/vvUsw	301					Ironworker	IrnWrk		1	QT_Hour		Y	Y	Y	N	1		RT_Labor					
+%R	6600	6576	5829	1567				CDl0wk67rkyUBzuIwLA0pA	102					Excavator	Exc		1	QT_Hour		Y	Y	Y	N	1		RT_Labor					
+%R	6601	6579	5829	1174				sUXLQNjDEk2BrNQuOR391w	1102					Paul Kim	KimP	Design Engineer	1	QT_Hour		Y	Y	Y	N	1		RT_Labor					
+%R	6609	6578	5829	1174				+RMY0ZibTkSJVcXBkDZ78g	2					Project Controls	Project Controls	Accounts Manager	1	QT_Hour		Y	Y	Y	N	1		RT_Labor					
+%R	6649	6579	5829	1166				NQ7uVBqN6EaLHjgy9pjd/w	8					Instrumentation Engineer	InsEng			QT_Hour		Y	Y	Y	Y	1		RT_Labor					
+%R	6650	6579	5829	1567				i2f+S1qCckyd89w8IAWKyA	10					HVAC	HVAC			QT_Hour		Y	Y	Y	Y	1		RT_Labor					
+%R	6878	6576	5829	1567				5HRE0XdnE0qbpD214bvZRA	3					Painter	Paint		1	QT_Hour		Y	Y	Y	N	1		RT_Labor					
+%R	6571		5829					JVyoBhYevkmiVZ63C0O7Mw	1					E&C Resources	E&C Resources		1	QT_Hour		Y	N	Y	N	1		RT_Labor					
+%T	ACTVTYPE
+%F	actv_code_type_id	actv_short_len	seq_num	actv_code_type	proj_id	wbs_id	actv_code_type_scope	export_flag
+%R	143	20	74250	Key Milestones			AS_Global	
+%R	147	3	17530	Department			AS_Global	
+%R	148	5	17540	Responsibility			AS_Global	
+%R	149	5	4301	Phase			AS_Global	
+%T	RSRCRATE
+%F	rsrc_rate_id	rsrc_id	max_qty_per_hr	cost_per_qty	start_date	shift_period_id	cost_per_qty2	cost_per_qty3	cost_per_qty4	cost_per_qty5
+%R	6950	6600	6	70.0000	2010-01-01 00:00					
+%R	6951	6587	3	45.0000	2010-01-01 00:00					
+%R	6952	6591	8	67.0000	2010-01-01 00:00					
+%R	6953	6595	10	55.0000	2010-01-01 00:00					
+%R	6954	6593	14	35.0000	2010-01-01 00:00					
+%R	6955	6592	4	45.0000	2010-01-01 00:00					
+%R	6956	6585	6	95.0000	2010-01-01 00:00					
+%R	6957	6590	4	55.0000	2010-01-01 00:00					
+%R	6963	6588	1	60.0000	2010-01-01 00:00					
+%R	6968	6583	1	105.0000	2010-01-01 00:00					
+%R	6972	6601	3	60.0000	2010-01-01 00:00					
+%R	6974	6609	2	55.0000	2010-01-01 00:00					
+%R	7003	6649	1.25	73.0000	2000-01-01 00:00					
+%R	7004	6650	2	44.0000	2000-01-01 00:00					
+%R	7153	6878	2	70.0000	2010-01-01 00:00		0.0000	0.0000	0.0000	0.0000
+%T	RSRCRCAT
+%F	rsrc_id	rsrc_catg_type_id	rsrc_catg_id
+%R	6583	10	12
+%R	6583	15	764
+%R	6583	85	622
+%R	6583	104	763
+%R	6585	10	12
+%R	6585	15	764
+%R	6585	85	623
+%R	6585	104	763
+%R	6587	10	12
+%R	6587	15	764
+%R	6587	85	624
+%R	6587	104	763
+%R	6588	10	12
+%R	6588	15	764
+%R	6588	85	625
+%R	6588	104	763
+%R	6590	10	11
+%R	6590	15	764
+%R	6590	85	621
+%R	6590	104	763
+%R	6591	10	11
+%R	6591	15	764
+%R	6591	85	622
+%R	6591	104	763
+%R	6592	10	11
+%R	6592	15	764
+%R	6592	85	623
+%R	6592	104	763
+%R	6593	10	11
+%R	6593	15	764
+%R	6593	85	624
+%R	6593	104	763
+%R	6595	10	11
+%R	6595	15	764
+%R	6595	85	625
+%R	6595	104	763
+%R	6600	10	16
+%R	6600	15	764
+%R	6600	85	621
+%R	6600	104	763
+%R	6601	10	13
+%R	6601	15	50
+%R	6601	85	625
+%R	6601	104	761
+%R	6609	10	12
+%R	6609	15	50
+%R	6609	85	625
+%R	6609	104	761
+%R	6649	10	271
+%R	6649	15	764
+%R	6649	85	622
+%R	6649	104	759
+%R	6650	10	16
+%R	6650	15	764
+%R	6650	85	622
+%R	6650	104	763
+%R	6878	10	13
+%R	6878	15	764
+%R	6878	85	623
+%R	6878	104	763
+%T	RSRCROLE
+%F	rsrc_id	role_id	skill_level	role_short_name	role_name	rsrc_short_name	rsrc_name	rsrc_type	rsrc_role_id
+%R	6583	1567	3	Trades	Trades	Elev Inst	Elevator Installer	RT_Labor	1567
+%R	6585	1567	3	Trades	Trades	Elec	Electrician	RT_Labor	1567
+%R	6587	1567	3	Trades	Trades	Floor	Floor and Carpet Layer	RT_Labor	1567
+%R	6588	1567	3	Trades	Trades	Operator	Operator	RT_Labor	1567
+%R	6590	1567	3	Trades	Trades	Plumb	Plumber	RT_Labor	1567
+%R	6591	1567	3	Trades	Trades	FCarp	Finish Carpenter	RT_Labor	1567
+%R	6592	1567	3	Trades	Trades	RCarp	Rough Carpenter	RT_Labor	1567
+%R	6593	1567	3	Trades	Trades	GenLabor	Laborer-Construction	RT_Labor	1567
+%R	6595	1567	3	Trades	Trades	IrnWrk	Ironworker	RT_Labor	1567
+%R	6600	1567	3	Trades	Trades	Exc	Excavator	RT_Labor	1567
+%R	6601	1174	3	Manage	Management	KimP	Paul Kim	RT_Labor	1174
+%R	6609	1170	3	Accounting	Accounting	Project Controls	Project Controls	RT_Labor	1174
+%R	6609	1174	3	Manage	Management	Project Controls	Project Controls	RT_Labor	1174
+%R	6649	1166	3	Engr	Engineer	InsEng	Instrumentation Engineer	RT_Labor	1166
+%R	6650	1567	3	Trades	Trades	HVAC	HVAC	RT_Labor	1567
+%R	6878	1567	3	Trades	Trades	Paint	Painter	RT_Labor	1567
+%T	TASK
+%F	task_id	proj_id	wbs_id	clndr_id	phys_complete_pct	rev_fdbk_flag	est_wt	lock_plan_flag	auto_compute_act_flag	complete_pct_type	task_type	duration_type	status_code	task_code	task_name	rsrc_id	total_float_hr_cnt	free_float_hr_cnt	remain_drtn_hr_cnt	act_work_qty	remain_work_qty	target_work_qty	target_drtn_hr_cnt	target_equip_qty	act_equip_qty	remain_equip_qty	cstr_date	act_start_date	act_end_date	late_start_date	late_end_date	expect_end_date	early_start_date	early_end_date	restart_date	reend_date	target_start_date	target_end_date	rem_late_start_date	rem_late_end_date	cstr_type	priority_type	suspend_date	resume_date	float_path	float_path_order	guid	tmpl_guid	cstr_date2	cstr_type2	driving_path_flag	act_this_per_work_qty	act_this_per_equip_qty	external_early_start_date	external_late_end_date	create_date	update_date	create_user	update_user	location_id	crt_path_num
+%R	92099	3940	23673	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1300	Award Contract for Flooring	6609	1848.65	0	39.4	0	38.4	38.4	39.4	0	0	0				2012-04-16 10:29	2012-04-23 08:53		2011-05-27 09:50	2011-06-03 08:14	2011-05-27 09:50	2011-06-06 09:14	2011-05-27 09:50	2011-06-06 09:14	2012-04-16 10:29	2012-04-23 08:53		PT_Top					hQ5wx386wkyHf63qkGIzeQ				N	0	0			2010-02-02 10:10	2026-02-20 11:37	admin1	admin		
+%R	92116	3940	23669	5829	100	N	0	N	Y	CP_Phys	TT_Mile	DT_FixedDrtn	TK_Complete	EC1090	Begin Building Construction				0	0	0	0	0	0	0	0		2011-02-28 08:00	2011-02-28 08:00								2011-03-01 08:00	2011-03-01 08:00				PT_Top					ZXpEUv+wrkWAbY+G5jYPfQ				N	0	0			2010-02-02 10:10	2026-02-20 11:37	admin1	admin		
+%R	92123	3940	23669	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1360	Form and Pour Slab	6591	1015.283333	0	97	0	768	768	97	0	0	0				2012-02-20 16:17	2012-03-07 16:17		2011-08-26 08:00	2011-09-12 17:00	2011-08-26 08:00	2011-09-14 09:00	2011-08-26 08:00	2011-09-14 09:00	2012-02-20 16:17	2012-03-07 16:17		PT_Top					5rddOMt3AkWuavweSH8SKA				N	0	0			2010-02-02 10:10	2026-02-20 11:37	admin1	admin		
+%R	92144	3940	23678	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1510	Rough-In Plumbing/Piping	6590	578.7	0	20.3833333333333	0	76.8	76.8	20.3833333333333	0	0	0				2012-12-05 08:53	2012-12-07 13:05		2012-08-24 15:11	2012-08-29 09:23	2012-08-24 15:00	2012-08-29 10:23	2012-08-24 15:00	2012-08-29 10:23	2012-12-05 08:53	2012-12-07 13:05		PT_Top					AMtSr+Od5keFjCKDi/Q3gw				N	0	0			2010-02-02 10:10	2026-02-20 11:37	admin1	admin		
+%R	92155	3940	23675	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1800	Finish Carpentry and Millwork	6591	0	0	96	0	96	96	96	0	0	0				2013-06-03 13:05	2013-06-19 13:05		2013-06-03 13:05	2013-06-19 13:05	2013-06-03 13:05	2013-06-19 13:05	2013-06-03 13:05	2013-06-19 13:05	2013-06-03 13:05	2013-06-19 13:05		PT_Top			1	12	GuV3qybsaE6knOXCcmovyg				Y	0	0			2010-02-02 10:10	2026-02-20 11:37	admin1	admin		
+%R	92164	3940	23670	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1480	Concrete Second Floor	6595	1015.283333	0	287	0	576	576	287	0	0	0				2012-08-27 10:29	2012-10-16 10:29		2012-03-01 11:12	2012-04-20 11:12	2012-03-01 11:12	2012-04-20 10:12	2012-03-01 11:12	2012-04-20 10:12	2012-08-27 10:29	2012-10-16 10:29		PT_Top					UfBOX5cp2kuQBbIAEVpr0w	ua/4hEtX1BGyaQBQ2rH1XQ			N	0	0			2010-02-02 10:10	2026-02-20 11:37	admin1	admin		
+%R	95128	4357	24538	5829	0	N	0	N	Y	CP_Drtn	TT_Mile	DT_FixedDrtn	TK_NotStart	EC1090	Begin Building Construction		1320.883333	0	0	0	0	0	0	0	0	0				2012-05-15 14:41	2012-05-15 14:41		2011-09-22 13:48	2011-09-22 13:48	2011-09-22 13:48	2011-09-22 13:48	2011-09-22 13:48	2011-09-22 13:48	2012-05-15 14:41	2012-05-15 14:41		PT_Top					fazLrnjARdCrw7RJMudKbg				N	0	0			2010-02-08 14:28	2011-03-23 11:57	admin1	admin		
+%R	95439	4366	24629	5829	0	N	0	N	Y	CP_Phys	TT_Mile	DT_FixedDrtn	TK_NotStart	EC1490	Rough-In Phase Begins		1735.783333	112	0	0	0	0	0	0	0	0				2012-09-03 08:35	2012-09-03 08:35		2011-11-03 08:48	2011-11-03 08:48	2011-11-03 08:48	2011-11-03 08:48	2011-11-03 08:48	2011-11-03 08:48	2012-09-03 08:35	2012-09-03 08:35		PT_Top					7VVFHkrHRmGyxSSzQCKZYw				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95440	4366	24629	5829	0	N	0	N	Y	CP_Phys	TT_FinMile	DT_FixedDrtn	TK_NotStart	EC1690	Rough In Complete		0	0	0	0	0	0	0	0	0	0				2012-09-05 09:23	2012-09-05 09:23		2012-09-05 09:23	2012-09-05 09:23	2012-09-05 09:23	2012-09-05 09:23	2012-09-05 09:23	2012-09-05 09:23	2012-09-05 09:23	2012-09-05 09:23		PT_Top			3	5	E9vGVyM5TquBmQX9GA9mwQ				Y	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95441	4366	24630	5829	100	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_Complete	EC1270	Award Contract for Heat Pump				0	0	0	0	48	0	0	0		2011-03-02 08:00	2011-03-14 17:00	2011-05-02 08:00	2011-05-02 08:00		2011-05-01 08:00	2011-05-01 08:00			2011-03-01 08:00	2011-03-08 17:00				PT_Top					B2+rgFMeTQOP0jqGSsVjoA				Y	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95442	4366	24630	5829	100	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_Complete	EC1190	Prepare and Solicit Bids for Heat Pump	6609			0	46	0	50.4	100.8	0	0	0		2011-01-07 13:00	2011-01-24 08:48	2011-05-02 08:00	2011-05-02 08:00		2011-05-01 08:00	2011-05-01 08:00			2011-01-11 13:00	2011-01-28 08:48				PT_Top					myquct0sS06QZ4w9J68xvA				Y	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95443	4366	24630	5829	100	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_Complete	EC1240	Review Bids for Heat Pump	6609			0	28	0	33.6	67.2	0	0	0		2011-01-28 08:48	2011-02-08 13:00	2011-05-02 08:00	2011-05-02 08:00		2011-05-01 08:00	2011-05-01 08:00			2011-01-28 08:48	2011-02-09 12:00				PT_Top					HihbCFt6T/iZT0H8KMsqig				Y	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95444	4366	24630	5829	14	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_Active	EC1290	Fabricate and Deliver Heat Pump and Controls	6609	0	0	2666.183333	200	1250	1478.4	2956.8	0	0	0		2011-02-22 08:00		2011-05-02 08:00	2012-08-09 10:11		2011-05-02 08:00	2012-08-09 10:11	2011-05-02 08:00	2012-08-21 10:11	2011-02-15 08:00	2012-07-26 12:48	2011-05-02 08:00	2012-08-09 10:11		PT_Top			3	1	CpUvA72vQJCraB2zTR7ySw				Y	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95445	4366	24630	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1500	Install HVAC Ducts	6650	1399.783333	0	168	0	168	168	168	0	0	0				2012-07-05 08:35	2012-08-03 08:35		2011-11-03 08:48	2011-12-02 08:48	2011-11-03 08:48	2011-12-05 09:48	2011-11-03 08:48	2011-12-05 09:48	2012-07-05 08:35	2012-08-03 08:35		PT_Top					uLGtajAjSrOIcCfoG5e6qA				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95446	4366	24630	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1630	Insulate Ducts	6650	1086.183333	1086.183333	33.6	0	33.6	33.6	33.6	0	0	0				2012-08-03 08:35	2012-08-09 10:11		2012-01-26 10:24	2012-02-01 12:00	2012-01-26 10:24	2012-02-01 12:00	2012-01-26 10:24	2012-02-01 12:00	2012-08-03 08:35	2012-08-09 10:11		PT_Top					v2GC7E5zSiqeYew7dMSuMA				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95447	4366	24630	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1650	Set Heat Pump	6588	0	0	84	0	84	84	84	0	0	0				2012-08-09 10:11	2012-08-23 15:11		2012-08-09 10:11	2012-08-23 15:11	2012-08-09 10:11	2012-08-23 15:11	2012-08-09 10:11	2012-08-23 15:11	2012-08-09 10:11	2012-08-23 15:11		PT_Top			3	2	gGgUPaveTUu8r+6IayBvGQ				Y	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95448	4366	24630	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1680	Startup and Test HVAC	6588	0	0	16.8	0	33.6	33.6	16.8	0	0	0				2012-09-03 08:35	2012-09-05 09:23		2012-09-03 08:35	2012-09-05 09:23	2012-09-04 08:00	2012-09-06 08:48	2012-09-04 08:00	2012-09-06 08:48	2012-09-03 08:35	2012-09-05 09:23		PT_Top			3	4	i5ECyo6sQzW7+vgypMxV3w				Y	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95449	4366	24630	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1770	Install AC Grills and Registers		148	148	40	0	0	0	40	0	0	0				2012-11-26 09:23	2012-12-03 09:23		2012-10-30 14:23	2012-11-06 14:23	2012-10-30 14:23	2012-11-06 14:23	2012-10-30 14:23	2012-11-06 14:23	2012-11-26 09:23	2012-12-03 09:23		PT_Top					q1EB49g2QCiviNKR0+iVMw				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95450	4366	24630	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1830	Test and Balance HVAC Equipment	6588	0	0	16.8	0	16.8	16.8	16.8	0	0	0				2013-01-03 10:11	2013-01-07 10:59		2013-01-03 10:11	2013-01-07 10:59	2013-01-03 10:11	2013-01-07 10:59	2013-01-03 10:11	2013-01-07 10:59	2013-01-03 10:11	2013-01-07 10:59		PT_Top			3	11	8WE58TjMRhikA4NwnH37wQ				Y	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95451	4366	24630	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1670	Relocate HVAC Chiller	6588	0	0	50.4	0	117.6	117.6	50.4	0	0	0				2012-08-23 15:11	2012-09-03 08:35		2012-08-23 15:11	2012-09-03 08:35	2012-08-23 15:11	2012-09-04 08:35	2012-08-23 15:11	2012-09-04 08:35	2012-08-23 15:11	2012-09-03 08:35		PT_Normal			3	3	dZLSsyHQSHC+xJNJMM/ELA				Y	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95452	4366	24631	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1520	Install Elevator Rails and Equipment	6583	1623.783333	1623.783333	16.8	0	16.8	16.8	16.8	0	0	0				2012-09-03 08:35	2012-09-05 09:23		2011-11-23 08:48	2011-11-25 09:36	2011-11-23 08:48	2011-11-28 09:36	2011-11-23 08:48	2011-11-28 09:36	2012-09-03 08:35	2012-09-05 09:23		PT_Top					95pLkW4BQXKetzbGfJpSEg				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95453	4366	24631	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1710	Install Elevator Cab and Finishes	6583	638.4	638.4	33.6	0	33.6	33.6	33.6	0	0	0				2012-12-25 16:47	2013-01-01 09:23		2012-09-05 09:23	2012-09-11 10:59	2012-09-05 09:23	2012-09-11 10:59	2012-09-05 09:23	2012-09-11 10:59	2012-12-25 16:47	2013-01-01 09:23		PT_Top					6Wy9TnIHQBCdXhzoByIRXg				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95454	4366	24632	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1440	Set Mechanical and Electrical Equipment	6588	1399.783333	0	252	0	252	252	252	0	0	0				2012-05-22 13:35	2012-07-05 08:35		2011-09-20 13:48	2011-11-03 08:48	2011-09-20 13:48	2011-11-03 08:48	2011-09-20 13:48	2011-11-03 08:48	2012-05-22 13:35	2012-07-05 08:35		PT_Top					LBysNFc2S9af3egF2dMiPA				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95455	4366	24632	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1510	Rough-In Plumbing/Piping	6590	1403.783333	409.6	16.8	0	33.6	33.6	16.8	0	0	0				2012-07-11 13:35	2012-07-13 14:23		2011-11-09 08:48	2011-11-11 09:36	2011-11-09 08:48	2011-11-11 09:36	2011-11-09 08:48	2011-11-11 09:36	2012-07-11 13:35	2012-07-13 14:23		PT_Top					QD5oGUVSRAKkq93xePKjdw				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95456	4366	24632	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1640	Install Wiring and Cable	6585	994.183333	951.783333	252	0	252	252	252	0	0	0				2012-07-18 13:35	2012-08-31 08:35		2012-01-26 10:24	2012-03-09 15:24	2012-01-26 10:24	2012-03-09 15:24	2012-01-26 10:24	2012-03-09 15:24	2012-07-18 13:35	2012-08-31 08:35		PT_Top					pRgH8WpnRrmJQzjulF2VkQ				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95457	4366	24632	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1660	Connect Equipment		42.4	0	8	0	0	0	8	0	0	0				2012-08-31 08:35	2012-09-03 08:35		2012-08-23 15:11	2012-08-24 15:11	2012-08-23 15:11	2012-08-24 15:11	2012-08-23 15:11	2012-08-24 15:11	2012-08-31 08:35	2012-09-03 08:35		PT_Top			4	1	gLCLgzJUQxGanpiJl7324g				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95458	4366	24633	5829	0	N	0	N	Y	CP_Phys	TT_Mile	DT_FixedDrtn	TK_NotStart	EC1590	Close-In Phase Begins		2178.183333	2178.183333	0	0	0	0	0	0	0	0				2013-01-11 13:35	2013-01-11 13:35		2011-12-28 10:24	2011-12-28 10:24	2011-12-28 10:24	2011-12-28 10:24	2011-12-28 10:24	2011-12-28 10:24	2013-01-11 13:35	2013-01-11 13:35		PT_Top					NdVb5q+VR2O4XHXwzRaVyg				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95459	4366	24633	5829	0	N	0	N	Y	CP_Phys	TT_FinMile	DT_FixedDrtn	TK_NotStart	EC1620	Building Enclosed		994.183333	0	0	0	0	0	0	0	0	0				2012-07-18 13:35	2012-07-18 13:35		2012-01-26 10:24	2012-01-26 10:24	2012-01-26 10:24	2012-01-26 10:24	2012-01-26 10:24	2012-01-26 10:24	2012-07-18 13:35	2012-07-18 13:35		PT_Top					J/DiVut8RimjPQaARs4VBw				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95460	4366	24634	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1560	Install Door and Window Frames	6591	1189.383333	0	16.8	0	16.8	16.8	16.8	0	0	0				2012-07-10 10:11	2012-07-12 10:59		2011-12-14 13:48	2011-12-16 14:36	2011-12-14 13:48	2011-12-16 14:36	2011-12-14 13:48	2011-12-16 14:36	2012-07-10 10:11	2012-07-12 10:59		PT_Top					VnKH4k0rQUa9qWkDwJt+JQ				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95461	4366	24634	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1580	Install Exterior Doors and Windows	6591	1189.383333	195.2	33.6	0	33.6	33.6	33.6	0	0	0				2012-07-12 10:59	2012-07-18 13:35		2011-12-16 14:36	2011-12-22 16:12	2011-12-16 14:36	2011-12-22 16:12	2011-12-16 14:36	2011-12-22 16:12	2012-07-12 10:59	2012-07-18 13:35		PT_Top					pXZxYvulTqmYeOOVtRWk6A				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95462	4366	24635	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1600	Insulation and Built-up Roofing	6593	994.183333	0	168	0	168	168	168	0	0	0				2012-06-19 13:35	2012-07-18 13:35		2011-12-28 10:24	2012-01-26 10:24	2011-12-28 10:24	2012-01-27 10:24	2011-12-28 10:24	2012-01-27 10:24	2012-06-19 13:35	2012-07-18 13:35		PT_Top					h6H2HFtbS7+aWfXV+4+02A				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95463	4366	24636	5829	100	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_Complete	EC1180	Prepare and Solicit Bids for Brick Exterior	6609			0	45	0	50.4	100.8	0	0	0		2011-01-05 08:00	2011-01-24 13:48	2012-05-29 15:59	2012-05-29 15:59		2011-05-01 08:00	2011-05-01 08:00			2011-01-03 08:00	2011-01-19 13:48				PT_Top					B9t5sOW3RwmuGZ79zq537g				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95464	4366	24636	5829	100	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_Complete	EC1220	Review Bids for Brick	6609			0	45	0	50.4	100.8	0	0	0		2011-01-19 13:48	2011-02-07 09:36	2012-05-29 15:59	2012-05-29 15:59		2011-05-01 08:00	2011-05-01 08:00			2011-01-19 13:48	2011-02-07 09:36				PT_Top					fXxCH133RZeNlmdO8MmENg				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95465	4366	24636	5829	100	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_Complete	EC1260	Award Contract for Brick	6609			0	19	0	16.8	33.6	0	0	0		2011-02-23 08:00	2011-03-08 09:36	2012-05-29 15:59	2012-05-29 15:59		2011-05-01 08:00	2011-05-01 08:00			2011-03-01 08:00	2011-03-07 09:36				PT_Top					H6vPj7INRIOVt4LxheobnA				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95466	4366	24636	5829	0	N	0	N	Y	CP_Phys	TT_Mile	DT_FixedDrtn	TK_Complete	EC1040	Assemble Brick Samples				0	0	0	0	0	0	0	0		2010-12-03 09:36	2010-12-03 09:36	2012-05-29 15:59	2012-05-29 15:59		2011-05-01 08:00	2011-05-01 08:00			2010-12-03 09:36	2010-12-03 09:36				PT_Top					zL53T+/9RimJE/vjzngKSQ				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95467	4366	24636	5829	100	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_Complete	EC1070	Review and Approve Brick Samples	6601			0	160	0	168	168	0	0	0		2010-12-03 09:36	2010-12-30 09:36	2012-05-29 15:59	2012-05-29 15:59		2011-05-01 08:00	2011-05-01 08:00			2010-12-03 09:36	2011-01-05 09:36				PT_Top					VJhIvr3MSvGtg4EcuXtPBA				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95468	4366	24636	5829	100	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_Complete	EC1280	Deliver Brick				0	0	0	0	8	0	0	0		2011-02-14 09:36	2011-02-16 09:36	2012-05-29 15:59	2012-05-29 15:59		2011-05-01 08:00	2011-05-01 08:00			2011-03-07 09:36	2011-03-08 09:36				PT_Top					oWkU+dB8RRCHxMrkYBJVGg				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95469	4366	24636	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1550	Brick Exterior Walls	6593	994.183333	0	117.6	0	117.6	117.6	117.6	0	0	0				2012-05-29 15:59	2012-06-19 13:35		2011-12-07 13:48	2011-12-28 10:24	2011-12-07 13:48	2011-12-29 10:24	2011-12-07 13:48	2011-12-29 10:24	2012-05-29 15:59	2012-06-19 13:35		PT_Top					PBuWvisMQmy85XcSSzMvVw				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95470	4366	24637	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1700	Drywall in Offices	6591	0	0	252	0	252	252	252	0	0	0				2012-09-05 09:23	2012-10-18 14:23		2012-09-05 09:23	2012-10-18 14:23	2012-09-05 09:23	2012-10-18 14:23	2012-09-05 09:23	2012-10-18 14:23	2012-09-05 09:23	2012-10-18 14:23		PT_Top			3	6	J7S/kkrCTbKLCfbedSPulg				Y	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95471	4366	24637	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1820	Touch-up and Clean-up	6591	0	0	16.8	0	78.4	78.4	16.8	0	0	0				2013-01-01 09:23	2013-01-03 10:11		2013-01-01 09:23	2013-01-03 10:11	2013-01-02 08:00	2013-01-04 08:48	2013-01-02 08:00	2013-01-04 08:48	2013-01-01 09:23	2013-01-03 10:11		PT_Top			3	10	LV8WnumQTNiVMfB+oFETdg				Y	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95472	4366	24637	5829	0	N	0	N	Y	CP_Phys	TT_FinMile	DT_FixedDrtn	TK_NotStart	EC1840	Finishes Complete		0	0	0	0	0	0	0	0	0	0				2013-01-07 10:59	2013-01-07 10:59		2013-01-07 10:59	2013-01-07 10:59	2013-01-07 10:59	2013-01-07 10:59	2013-01-07 10:59	2013-01-07 10:59	2013-01-07 10:59	2013-01-07 10:59		PT_Top			3	12	JZ0BSlgsTNezaq493rYxeQ				Y	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95473	4366	24637	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1850	Punch List	6878	0	0	33.6	0	78.4	78.4	33.6	0	0	0				2013-01-07 10:59	2013-01-11 13:35		2013-01-07 10:59	2013-01-11 13:35	2013-01-07 10:59	2013-01-11 13:35	2013-01-07 10:59	2013-01-11 13:35	2013-01-07 10:59	2013-01-11 13:35		PT_Top			3	13	S4uetHyuT+eYssCyLIFBnQ				Y	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95474	4366	24637	5829	0	N	0	N	Y	CP_Phys	TT_FinMile	DT_FixedDrtn	TK_NotStart	EC1860	Building Addition Complete		0	0	0	0	0	0	0	0	0	0				2013-01-11 13:35	2013-01-11 13:35		2013-01-11 13:35	2013-01-11 13:35	2013-01-11 13:35	2013-01-11 13:35	2013-01-11 13:35	2013-01-11 13:35	2013-01-11 13:35	2013-01-11 13:35		PT_Top			3	14	3Qy5LylyQG+Dm/cuVx6vRw				Y	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95475	4366	24638	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1760	Install Lighting Fixtures	6585	137.6	137.6	50.4	0	100.8	100.8	50.4	0	0	0				2012-11-22 15:59	2012-12-03 09:23		2012-10-30 14:23	2012-11-07 16:47	2012-10-30 14:23	2012-11-08 08:47	2012-10-30 14:23	2012-11-08 08:47	2012-11-22 15:59	2012-12-03 09:23		PT_Top					h9hSLyvPTEywHJVnvFYgvA				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95476	4366	24638	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1810	Install Plumbing Fixtures	6590	50.4	50.4	33.6	0	33.6	33.6	33.6	0	0	0				2012-12-25 16:47	2013-01-01 09:23		2012-12-17 14:23	2012-12-21 15:59	2012-12-17 14:23	2012-12-21 15:59	2012-12-17 14:23	2012-12-21 15:59	2012-12-25 16:47	2013-01-01 09:23		PT_Top			7	1	Q2dpYLvPSNifIYW9Zi/IGw				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95477	4366	24639	5829	100	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_Complete	EC1170	Prepare and Solicit Bids for Flooring	6609			0	100	0	84	168	0	0	0		2011-01-03 09:36	2011-02-08 09:36	2012-02-27 13:35	2012-02-27 13:35		2011-05-01 08:00	2011-05-01 08:00			2011-01-03 09:36	2011-02-01 09:36				PT_Top					a7G7KvixQqeyH8Cuv8qBPw				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95478	4366	24639	5829	100	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_Complete	EC1250	Review Bids for Flooring	6609			0	48	0	50.4	100.8	0	0	0		2011-02-02 08:00	2011-02-18 13:48	2012-02-27 13:35	2012-02-27 13:35		2011-05-01 08:00	2011-05-01 08:00			2011-03-01 08:00	2011-03-17 12:48				PT_Top					uXe1HAvZSm2mx9x4vU07yQ				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95479	4366	24639	5829	100	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_Complete	EC1300	Award Contract for Flooring	6609			0	16	0	16.8	33.6	0	0	0		2011-02-18 13:48	2011-02-25 15:24	2012-02-27 13:35	2012-02-27 13:35		2011-05-01 08:00	2011-05-01 08:00			2011-03-17 13:48	2011-03-23 15:24				PT_Top					2IPJHDL4SJWeFtivlUGtag				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95480	4366	24639	5829	0	N	0	N	Y	CP_Phys	TT_Mile	DT_FixedDrtn	TK_Complete	EC1060	Assemble and Submit Flooring Samples				0	0	0	0	0	0	0	0		2010-12-03 09:36	2010-12-03 09:36	2012-02-27 13:35	2012-02-27 13:35		2011-05-01 08:00	2011-05-01 08:00			2010-12-03 09:36	2010-12-03 09:36				PT_Top					+h708QAET42u3fBExZtQHA				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95481	4366	24639	5829	100	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_Complete	EC1080	Review and Approve Flooring	6601			0	180	0	168	168	0	0	0		2010-12-03 09:36	2011-01-10 09:36	2012-02-27 13:35	2012-02-27 13:35		2011-05-01 08:00	2011-05-01 08:00			2010-12-03 09:36	2011-01-05 09:36				PT_Top					gEAvPHwpT1qv203RtFjWfQ				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95482	4366	24639	5829	23	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_Active	EC1310	Fabricate and Deliver Flooring	6609	1724.583333	1724.583333	1596.8	185	750	974.4	1948.8	0	0	0		2011-03-01 08:00		2012-02-27 13:35	2012-12-03 09:23		2011-05-02 08:00	2012-02-03 13:48	2011-05-02 08:00	2012-02-13 14:48	2011-03-01 08:00	2012-02-13 13:48	2012-02-27 13:35	2012-12-03 09:23		PT_Top					F3QY+oC+R7WqMjboSda9mg				N	0	0			2010-02-08 14:59	2025-12-05 09:31	admin1	admin		
+%R	95483	4366	24639	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1790	Install Floor and Carpeting	6587	0	0	84	0	84	84	84	0	0	0				2012-12-03 09:23	2012-12-17 14:23		2012-12-03 09:23	2012-12-17 14:23	2012-12-03 09:23	2012-12-17 14:23	2012-12-03 09:23	2012-12-17 14:23	2012-12-03 09:23	2012-12-17 14:23		PT_Top			3	8	0rZjJV3eThKWpe/lXitaaw				Y	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95484	4366	24640	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1720	Paint Building Interior	6878	532	532	84	0	84	84	84	0	0	0				2012-12-17 14:23	2013-01-01 09:23		2012-09-14 09:23	2012-09-28 14:23	2012-09-14 09:23	2012-09-28 14:23	2012-09-14 09:23	2012-09-28 14:23	2012-12-17 14:23	2013-01-01 09:23		PT_Top					9v/vssIYRzy4CQw78GCZJA				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95485	4366	24641	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1740	Install Ceiling Grid	6591	0	0	252	0	252	252	252	0	0	0				2012-10-18 14:23	2012-12-03 09:23		2012-10-18 14:23	2012-12-03 09:23	2012-10-18 14:23	2012-12-04 10:23	2012-10-18 14:23	2012-12-04 10:23	2012-10-18 14:23	2012-12-03 09:23		PT_Top			3	7	tD7nieIQS5mdk8ibwd6zKQ				Y	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95486	4366	24641	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1800	Finish Carpentry and Millwork	6591	0	0	84	0	84	84	84	0	0	0				2012-12-17 14:23	2013-01-01 09:23		2012-12-17 14:23	2013-01-01 09:23	2012-12-17 14:23	2013-01-03 09:23	2012-12-17 14:23	2013-01-03 09:23	2012-12-17 14:23	2013-01-01 09:23		PT_Top			3	9	Gp0WamfzROq3O8k1Bz4wDA				Y	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95487	4366	24642	5829	100	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_Complete	EC1000	Design Building Addition	6601			0	386.4	0	386.4	386.4	0	0	0		2010-09-01 08:00	2010-11-08 10:24	2011-05-02 08:00	2011-05-02 08:00		2011-05-01 08:00	2011-05-01 08:00			2010-09-01 08:00	2010-11-09 11:24				PT_Top					W9HqHm4uT32YVptf3PgLrg				Y	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95488	4366	24642	5829	100	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_Complete	EC1050	Assemble Technical Data for Heat Pump	6601			0	55	0	50.4	50.4	0	0	0		2010-12-06 09:36	2010-12-15 13:00	2011-05-02 08:00	2011-05-02 08:00		2011-05-01 08:00	2011-05-01 08:00			2010-12-03 09:36	2010-12-13 12:00				PT_Top					Ez2D+r8FTV2BVbFbId5aTw				Y	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95489	4366	24642	5829	100	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_Complete	EC1160	Review Technical Data on Heat Pumps	6601			0	162	0	168	168	0	0	0		2010-12-13 13:00	2011-01-07 13:00	2011-05-02 08:00	2011-05-02 08:00		2011-05-01 08:00	2011-05-01 08:00			2010-12-13 13:00	2011-01-13 12:00				PT_Top					BZRyROCRQYOnycahF+P2AA				Y	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95490	4366	24642	5829	100	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_Complete	EC1030	Review and Approve Designs	6601			0	151.2	0	151.2	151.2	0	0	0		2010-11-08 10:24	2010-12-03 09:36	2011-05-02 08:00	2011-05-02 08:00		2011-05-01 08:00	2011-05-01 08:00			2010-11-08 10:24	2010-12-06 09:36				PT_Top					tP16aCWqQVuIPSWvSj3Kiw				Y	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95491	4366	24642	5829	0	N	0	N	Y	CP_Drtn	TT_Mile	DT_FixedDrtn	TK_Complete	EC1010	Start Office Building Addition Project				0	0	0	0	0	0	0	0		2010-09-01 08:00	2010-09-01 08:00	2011-05-02 08:00	2011-05-02 08:00		2011-05-01 08:00	2011-05-01 08:00			2010-09-01 08:00	2010-09-01 08:00				PT_Normal					DSrR6WpZSLqJvY2ShtFYaw				Y	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95492	4366	24643	5829	0	N	0	N	Y	CP_Phys	TT_Mile	DT_FixedDrtn	TK_Complete	EC1090	Begin Building Construction				0	0	0	0	0	0	0	0		2010-12-03 09:36	2010-12-03 09:36	2011-10-21 10:11	2011-10-21 10:11		2011-05-01 08:00	2011-05-01 08:00			2010-12-03 09:36	2010-12-03 09:36				PT_Top					cRv5tdlETjq6DYKn71MBCg				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95493	4366	24643	5829	100	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_Complete	EC1100	Site Preparation	6600			0	290	0	302.4	302.4	0	0	0		2010-12-03 09:36	2011-01-24 08:00	2011-10-21 10:11	2011-10-21 10:11		2011-05-01 08:00	2011-05-01 08:00			2010-12-03 09:36	2011-01-27 17:00				PT_Top					6VWvUoqZSnS+n9WoBgjsAA				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95494	4366	24643	5829	100	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_Complete	EC1230	Excavation	6600			0	157	0	168	168	0	0	0		2011-01-26 08:00	2011-02-24 08:00	2011-10-21 10:11	2011-10-21 10:11		2011-05-01 08:00	2011-05-01 08:00			2011-01-26 08:00	2011-02-23 17:00				PT_Top					Gis7Jd4ZSTKdCGPbLGHhew				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95495	4366	24643	5829	100	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_Complete	EC1320	Install Underground Water Lines	6590			0	95	0	84	84	0	0	0		2011-02-22 08:00	2011-02-28 13:00	2011-10-21 10:11	2011-10-21 10:11		2011-05-01 08:00	2011-05-01 08:00			2011-03-01 08:00	2011-03-15 11:00				PT_Top					f0XWya/HRx6Xe/OOGEcxKg				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95496	4366	24643	5829	100	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_Complete	EC1330	Install Underground Electric Conduit	6585			0	87	0	84	84	0	0	0		2011-02-17 08:00	2011-02-25 13:00	2011-10-21 10:11	2011-10-21 10:11		2011-05-01 08:00	2011-05-01 08:00			2011-03-01 08:00	2011-03-15 11:00				PT_Top					Aue6Un1VR0CGJPYLuR6gZw				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95497	4366	24643	5829	100	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_Complete	EC1340	Form/Pour Concrete Footings	6595			0	480	0	504	168	0	0	0		2011-03-11 13:00	2011-04-11 13:00	2011-10-21 10:11	2011-10-21 10:11		2011-05-01 08:00	2011-05-01 08:00			2011-03-15 13:00	2011-04-13 13:00				PT_Top					tRkLQKauTmuxtDhfiwQ+ow				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95498	4366	24643	5829	70	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_Active	EC1350	Concrete Foundation Walls	6595	994.183333	0	68	315	219.999999	504	168	0	0	0		2011-04-15 13:00		2011-10-21 10:11	2011-11-02 15:11		2011-05-02 08:00	2011-05-12 12:00	2011-05-02 08:00	2011-05-12 13:00	2011-04-13 13:00	2011-05-12 13:00	2011-10-21 10:11	2011-11-02 15:11		PT_Top					Vrh9a4YwRCWqYO6cXVDbiQ				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95499	4366	24643	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1370	Backfill and Compact Walls	6600	994.183333	0	33.6	0	67.2	67.2	33.6	0	0	0				2011-11-17 10:11	2011-11-23 11:47		2011-05-27 08:00	2011-06-02 09:36	2011-05-27 08:00	2011-06-03 09:36	2011-05-27 08:00	2011-06-03 09:36	2011-11-17 10:11	2011-11-23 11:47		PT_Top					PnhjASEiRjSDJW/2AHBLBQ				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95500	4366	24643	5829	0	N	0	N	Y	CP_Phys	TT_FinMile	DT_FixedDrtn	TK_NotStart	EC1380	Foundation Phase Complete		1501.683333	486.4	0	0	0	0	0	0	0	0				2012-02-20 16:17	2012-02-20 16:17		2011-06-02 09:36	2011-06-02 09:36	2011-06-02 09:36	2011-06-02 09:36	2011-06-02 09:36	2011-06-02 09:36	2012-02-20 16:17	2012-02-20 16:17		PT_Top					CcUihiP+R5yoVG15tIZb5A				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95501	4366	24643	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1360	Form and Pour Slab	6591	994.183333	0	84	0	336	336	84	0	0	0				2011-11-02 15:11	2011-11-17 10:11		2011-05-12 13:00	2011-05-26 17:00	2011-05-12 13:00	2011-05-27 08:00	2011-05-12 13:00	2011-05-27 08:00	2011-11-02 15:11	2011-11-17 10:11		PT_Top					mTsU+KNaSJuzPBllFMTWGw				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95502	4366	24644	5829	0	N	0	N	Y	CP_Phys	TT_Mile	DT_FixedDrtn	TK_NotStart	EC1410	Begin Structural Phase		3034.983333	3034.983333	0	0	0	0	0	0	0	0				2013-01-11 13:35	2013-01-11 13:35		2011-08-01 09:36	2011-08-01 09:36	2011-08-01 09:36	2011-08-01 09:36	2011-08-01 09:36	2011-08-01 09:36	2013-01-11 13:35	2013-01-11 13:35		PT_Top					dyYvhftGSSqJRh/R0hZoHw				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95503	4366	24644	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1390	Erect Structural Frame	6595	994.183333	0	336	0	168	168	336	0	0	0				2011-11-23 11:47	2012-01-20 11:47		2011-06-02 09:36	2011-08-01 09:36	2011-06-02 09:36	2011-08-02 09:36	2011-06-02 09:36	2011-08-02 09:36	2011-11-23 11:47	2012-01-20 11:47		PT_Top					sxKmsRumSMmtWhtA8mJD3A				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95504	4366	24644	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1420	Floor Decking	6595	994.183333	0	235.2	0	235.2	235.2	235.2	0	0	0				2012-01-20 11:47	2012-03-01 15:59		2011-08-01 09:36	2011-09-09 13:48	2011-08-01 09:36	2011-09-12 13:48	2011-08-01 09:36	2011-09-12 13:48	2012-01-20 11:47	2012-03-01 15:59		PT_Top					Datzp651TSaSlppOOAKG1g				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95505	4366	24644	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1460	Erect Stairwell and Elevator Walls	6593	1078.183333	0	168	0	168	168	168	0	0	0				2012-04-30 15:59	2012-05-29 15:59		2011-10-25 08:48	2011-11-23 08:48	2011-10-25 08:48	2011-11-23 09:48	2011-10-25 08:48	2011-11-23 09:48	2012-04-30 15:59	2012-05-29 15:59		PT_Top					fr3PphehSx2ZRMLPt4yMHg				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95506	4366	24644	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1430	Concrete First Floor	6595	994.183333	0	252	0	504	504	252	0	0	0				2012-03-01 15:59	2012-04-16 10:59		2011-09-09 13:48	2011-10-25 08:48	2011-09-09 13:48	2011-10-25 08:48	2011-09-09 13:48	2011-10-25 08:48	2012-03-01 15:59	2012-04-16 10:59		PT_Top					Gydn5m8tRz6VxUQdCkZASA				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95507	4366	24644	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1470	Concrete Basement Slab	6595	1078.183333	84	168	0	840	840	168	0	0	0				2012-04-30 15:59	2012-05-29 15:59		2011-10-25 08:48	2011-11-23 08:48	2011-10-25 08:48	2011-11-23 09:48	2011-10-25 08:48	2011-11-23 09:48	2012-04-30 15:59	2012-05-29 15:59		PT_Top					rHh9bwWPQYOHUYiEVgiunA				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95508	4366	24644	5829	0	N	0	N	Y	CP_Phys	TT_FinMile	DT_FixedDrtn	TK_NotStart	EC1540	Structure Complete		994.183333	0	0	0	0	0	0	0	0	0				2012-05-29 15:59	2012-05-29 15:59		2011-12-07 13:48	2011-12-07 13:48	2011-12-07 13:48	2011-12-07 13:48	2011-12-07 13:48	2011-12-07 13:48	2012-05-29 15:59	2012-05-29 15:59		PT_Top					Sfy7ITOeQX2OxbrWMXvYwQ				N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	95509	4366	24644	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1480	Concrete Second Floor	6595	994.183333	0	252	0	504	504	252	0	0	0				2012-04-16 10:59	2012-05-29 15:59		2011-10-25 08:48	2011-12-07 13:48	2011-10-25 08:48	2011-12-08 14:48	2011-10-25 08:48	2011-12-08 14:48	2012-04-16 10:59	2012-05-29 15:59		PT_Top					wJeUagW7QCWVa7ntEHg7gA	ua/4hEtX1BGyaQBQ2rH1XQ			N	0	0			2010-02-08 14:59	2011-03-23 11:58	admin1	admin		
+%R	123983	4515	31499	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1300	Award Contract for Flooring	6609	1848.65	0	39.4	0	38.4	38.4	39.4	0	0	0				2012-04-16 10:29	2012-04-23 08:53		2011-05-27 09:50	2011-06-03 08:14	2011-05-27 09:50	2011-06-06 09:14	2011-05-27 09:50	2011-06-06 09:14	2012-04-16 10:29	2012-04-23 08:53		PT_Top					NQrRMfUTyEOUSuElccKPJw				N	0	0			2025-09-10 17:30	2025-09-10 17:30	admin1	admin		
+%R	124000	4515	31495	5829	100	N	0	N	Y	CP_Phys	TT_Mile	DT_FixedDrtn	TK_Complete	EC1090	Begin Building Construction				0	0	0	0	0	0	0	0		2011-02-28 08:00	2011-02-28 08:00								2011-03-01 08:00	2011-03-01 08:00				PT_Top					n1EYAirlX0OtekMV5ehQ7A				N	0	0			2025-09-10 17:30	2025-09-10 17:30	admin1	admin		
+%R	124007	4515	31495	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1360	Form and Pour Slab	6591	1015.283333	0	97	0	768	768	97	0	0	0				2012-02-20 16:17	2012-03-07 16:17		2011-08-26 08:00	2011-09-12 17:00	2011-08-26 08:00	2011-09-14 09:00	2011-08-26 08:00	2011-09-14 09:00	2012-02-20 16:17	2012-03-07 16:17		PT_Top					QWRqq2lhcEaXQ58PCHAmLg				N	0	0			2025-09-10 17:30	2025-09-10 17:30	admin1	admin		
+%R	124028	4515	31504	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1510	Rough-In Plumbing/Piping	6590	578.7	0	20.3833333333333	0	76.8	76.8	20.3833333333333	0	0	0				2012-12-05 08:53	2012-12-07 13:05		2012-08-24 15:11	2012-08-29 09:23	2012-08-24 15:00	2012-08-29 10:23	2012-08-24 15:00	2012-08-29 10:23	2012-12-05 08:53	2012-12-07 13:05		PT_Top					LZ4uzNLuf0K3vBZ11bwUhQ				N	0	0			2025-09-10 17:30	2025-09-10 17:30	admin1	admin		
+%R	124039	4515	31501	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1800	Finish Carpentry and Millwork	6591	0	0	96	0	96	96	96	0	0	0				2013-06-03 13:05	2013-06-19 13:05		2013-06-03 13:05	2013-06-19 13:05	2013-06-03 13:05	2013-06-19 13:05	2013-06-03 13:05	2013-06-19 13:05	2013-06-03 13:05	2013-06-19 13:05		PT_Top			1	12	QATpBjoaU0emRj5CQDUbkg				Y	0	0			2025-09-10 17:30	2025-09-10 17:30	admin1	admin		
+%R	124048	4515	31496	5829	0	N	1	N	Y	CP_Phys	TT_Task	DT_FixedDrtn	TK_NotStart	EC1480	Concrete Second Floor	6595	1015.283333	0	287	0	576	576	287	0	0	0				2012-08-27 10:29	2012-10-16 10:29		2012-03-01 11:12	2012-04-20 11:12	2012-03-01 11:12	2012-04-20 10:12	2012-03-01 11:12	2012-04-20 10:12	2012-08-27 10:29	2012-10-16 10:29		PT_Top					Q6PVDxLfjEG5i7x0xvpbYg	ua/4hEtX1BGyaQBQ2rH1XQ			N	0	0			2025-09-10 17:30	2025-09-10 17:30	admin1	admin		
+%T	WBSBUDG
+%F	wbs_budg_id	proj_id	wbs_id	start_date	spend_cost	benefit_cost
+%R	2631	3940	23664	2004-05-01 00:00	0.0000	0.0000
+%R	2632	3940	23664	2004-06-01 00:00	0.0000	0.0000
+%R	2633	3940	23664	2004-07-01 00:00	0.0000	0.0000
+%R	2634	3940	23664	2004-08-01 00:00	0.0000	0.0000
+%R	2635	3940	23664	2004-09-01 00:00	0.0000	0.0000
+%R	2636	3940	23664	2004-10-01 00:00	0.0000	0.0000
+%R	2637	3940	23664	2004-11-01 00:00	0.0000	0.0000
+%R	2638	3940	23664	2004-12-01 00:00	0.0000	0.0000
+%R	2639	3940	23664	2005-01-01 00:00	0.0000	0.0000
+%R	2640	3940	23664	2005-02-01 00:00	0.0000	0.0000
+%R	2641	3940	23664	2005-03-01 00:00	0.0000	0.0000
+%R	2642	3940	23664	2005-04-01 00:00	0.0000	0.0000
+%R	2643	3940	23664	2005-05-01 00:00	0.0000	0.0000
+%R	2644	3940	23664	2005-06-01 00:00	0.0000	0.0000
+%R	2645	3940	23664	2005-07-01 00:00	0.0000	0.0000
+%R	2820	4357	24523	2004-05-01 00:00	0.0000	0.0000
+%R	2821	4357	24523	2004-06-01 00:00	0.0000	0.0000
+%R	2822	4357	24523	2004-07-01 00:00	0.0000	0.0000
+%R	2823	4357	24523	2004-08-01 00:00	0.0000	0.0000
+%R	2824	4357	24523	2004-09-01 00:00	0.0000	0.0000
+%R	2825	4357	24523	2004-10-01 00:00	0.0000	0.0000
+%R	2826	4357	24523	2004-11-01 00:00	0.0000	0.0000
+%R	2827	4357	24523	2004-12-01 00:00	0.0000	0.0000
+%R	2828	4357	24523	2005-01-01 00:00	0.0000	0.0000
+%R	2829	4357	24523	2005-02-01 00:00	0.0000	0.0000
+%R	2830	4357	24523	2005-03-01 00:00	0.0000	0.0000
+%R	2831	4357	24523	2005-04-01 00:00	0.0000	0.0000
+%R	2832	4357	24523	2005-05-01 00:00	0.0000	0.0000
+%R	2833	4357	24523	2005-06-01 00:00	0.0000	0.0000
+%R	2834	4357	24523	2005-07-01 00:00	0.0000	0.0000
+%R	2871	4366	24628	2004-05-01 00:00	0.0000	0.0000
+%R	2872	4366	24628	2004-06-01 00:00	0.0000	0.0000
+%R	2873	4366	24628	2004-07-01 00:00	0.0000	0.0000
+%R	2874	4366	24628	2004-08-01 00:00	0.0000	0.0000
+%R	2875	4366	24628	2004-09-01 00:00	0.0000	0.0000
+%R	2876	4366	24628	2004-10-01 00:00	0.0000	0.0000
+%R	2877	4366	24628	2004-11-01 00:00	0.0000	0.0000
+%R	2878	4366	24628	2004-12-01 00:00	0.0000	0.0000
+%R	2879	4366	24628	2005-01-01 00:00	0.0000	0.0000
+%R	2880	4366	24628	2005-02-01 00:00	0.0000	0.0000
+%R	2881	4366	24628	2005-03-01 00:00	0.0000	0.0000
+%R	2882	4366	24628	2005-04-01 00:00	0.0000	0.0000
+%R	2883	4366	24628	2005-05-01 00:00	0.0000	0.0000
+%R	2884	4366	24628	2005-06-01 00:00	0.0000	0.0000
+%R	2885	4366	24628	2005-07-01 00:00	0.0000	0.0000
+%R	3513	4515	31490	2004-05-01 00:00	0.0000	0.0000
+%R	3514	4515	31490	2004-06-01 00:00	0.0000	0.0000
+%R	3515	4515	31490	2004-07-01 00:00	0.0000	0.0000
+%R	3516	4515	31490	2004-08-01 00:00	0.0000	0.0000
+%R	3517	4515	31490	2004-09-01 00:00	0.0000	0.0000
+%R	3518	4515	31490	2004-10-01 00:00	0.0000	0.0000
+%R	3519	4515	31490	2004-11-01 00:00	0.0000	0.0000
+%R	3520	4515	31490	2004-12-01 00:00	0.0000	0.0000
+%R	3521	4515	31490	2005-01-01 00:00	0.0000	0.0000
+%R	3522	4515	31490	2005-02-01 00:00	0.0000	0.0000
+%R	3523	4515	31490	2005-03-01 00:00	0.0000	0.0000
+%R	3524	4515	31490	2005-04-01 00:00	0.0000	0.0000
+%R	3525	4515	31490	2005-05-01 00:00	0.0000	0.0000
+%R	3526	4515	31490	2005-06-01 00:00	0.0000	0.0000
+%R	3527	4515	31490	2005-07-01 00:00	0.0000	0.0000
+%T	WBSMEMO
+%F	wbs_memo_id	proj_id	memo_type_id	wbs_id	wbs_memo
+%R	5294	3940	72	23664	<HTML><BODY></BODY></HTML>
+%R	5295	3940	123	23664	<HTML><BODY></BODY></HTML>
+%R	5388	4357	72	24523	<HTML><BODY></BODY></HTML>
+%R	5389	4357	123	24523	<HTML><BODY></BODY></HTML>
+%R	5469	4366	72	24628	<HTML><BODY></BODY></HTML>
+%R	5470	4366	123	24628	<HTML><BODY></BODY></HTML>
+%R	5471	4366	477	24629	
+%R	5472	4366	477	24630	<HTML><BODY></BODY></HTML>
+%R	5473	4366	477	24631	
+%R	5474	4366	477	24632	<HTML><BODY></BODY></HTML>
+%R	5475	4366	477	24633	
+%R	5476	4366	477	24634	
+%R	5477	4366	477	24635	
+%R	5478	4366	477	24636	<HTML><BODY></BODY></HTML>
+%R	5479	4366	477	24637	
+%R	5480	4366	477	24638	
+%R	5481	4366	477	24639	
+%R	5482	4366	477	24640	
+%R	5483	4366	477	24641	
+%R	5484	4366	477	24642	
+%R	5485	4366	477	24643	
+%R	5486	4366	477	24644	
+%R	5955	4515	72	31490	<HTML><BODY></BODY></HTML>
+%R	5956	4515	123	31490	<HTML><BODY></BODY></HTML>
+%T	ACTVCODE
+%F	actv_code_id	parent_actv_code_id	actv_code_type_id	actv_code_name	short_name	seq_num	color	total_assignments
+%R	1511		143	Key Milestones	Key MS	0		13
+%R	1518		147	Engineering Department	ENG	10		7
+%R	1519		147	Purchasing Department	PCH	20		14
+%R	1521		147	Construction Department	CON	40		50
+%R	1523		148	Tom Mills	MILLS	20		4
+%R	1524		148	Linda Haris	HARIS	30		17
+%R	1526		148	Meg Foley	FOLEY	50		19
+%R	1528		148	Joe Nolan	NOLAN	70		31
+%R	1530		149	Design and Engineering Phase	DESGN	10		5
+%R	1531		149	Procurement Phase	PROCR	20		16
+%R	1535		149	Foundation Construction Phase	FOUND	60		10
+%R	1536		149	Structural Phase	STRUC	70		8
+%R	1537		149	Rough-In Phase	ROUGH	80		11
+%R	1538		149	Close-In Phase	CLOSE	90		6
+%R	1539		149	Finishes and Closeout Phase	FINSH	100		15
+%T	PROJCOST
+%F	cost_item_id	acct_id	pobs_id	cost_type_id	proj_id	task_id	cost_name	po_number	vendor_name	act_cost	cost_per_qty	remain_cost	target_cost	cost_load_type	auto_compute_act_flag	target_qty	qty_name	cost_descr	contract_manager_import
+%R	19024			4	4366	95455	Piping Material			0.0000	10.0000	5000.0000	5000.0000	CL_Start	N	500	Cubic Yards		
+%R	19025			478	4366	95462	Crane			0.0000	800.0000	800.0000	800.0000	CL_Uniform	N	1	Each		
+%R	19026			478	4366	95469	Crane			0.0000	2240.0000	6720.0000	6720.0000	CL_Uniform	N	3	Each		
+%R	19027			4	4366	95485	Ceiling Tile			0.0000	6620.0000	6620.0000	6620.0000	CL_Uniform	N	1			
+%R	19028			4	4366	95485	Ceiling TIle Spec Change			0.0000	2549.0000	2540.0000	2540.0000	CL_Uniform	N	0.996469			
+%R	19029			478	4366	95497	Crane			800.0000	800.0000	0.0000	800.0000	CL_Uniform	N	1	Each		
+%R	19030			478	4366	95498	Crane			476.1905	800.0000	323.8095	800.0000	CL_Uniform	N	1	Each		
+%R	19031			478	4366	95501	Crane			0.0000	400.0000	400.0000	400.0000	CL_Uniform	N	1	Each		
+%R	19032			478	4366	95503	Crane			0.0000	1600.0000	1600.0000	1600.0000	CL_Uniform	N	1	Each		
+%R	19033			478	4366	95504	Crane			0.0000	1120.0000	1120.0000	1120.0000	CL_Uniform	N	1	Each		
+%R	19034			478	4366	95506	Crane			0.0000	1200.0000	1200.0000	1200.0000	CL_Uniform	N	1	Each		
+%R	19035			478	4366	95507	Crane			0.0000	800.0000	1600.0000	1600.0000	CL_Uniform	N	2	Each		
+%R	19036			478	4366	95509	Crane			0.0000	1200.0000	1200.0000	1200.0000	CL_Uniform	N	1	Each		
+%T	PROJISSU
+%F	issue_id	obs_id	proj_id	rsrc_id	task_id	thresh_id	thresh_parm_id	track_view_id	wbs_id	add_by_name	issue_name	resolv_date	add_date	priority_type	status_code	base_proj_id	hi_parm_value	issue_value	lo_parm_value	issue_notes
+%R	1472	540	4366						24628	admin1	qsdfsaf		2010-08-25 08:44	PT_Normal	IS_Open		0	0	0	&nbsp;uyiuyi <A href=""http://www.google.com"">uyiuyiuiu</A>
+%T	TASKDOC
+%F	taskdoc_id	doc_id	proj_id	wbs_id	wp_flag	task_id
+%R	21139	20028	4366	24628	N	
+%R	21140	20032	4366	24630	N	
+%R	21141	20032	4366	24630	N	95442
+%R	21142	20032	4366	24630	N	95444
+%R	21143	20029	4366	24642	N	
+%R	21144	20029	4366	24642	N	95487
+%R	21145	20030	4366	24642	N	95487
+%R	21150	20031	4366	24644	N	95502
+%R	21151	20031	4366	24644	N	95503
+%T	TASKFDBK
+%F	task_id	proj_id	task_fdbk
+%R	95439	4366	
+%R	95440	4366	
+%R	95441	4366	
+%R	95442	4366	
+%R	95443	4366	
+%R	95444	4366	
+%R	95445	4366	
+%R	95446	4366	
+%R	95447	4366	
+%R	95448	4366	
+%R	95449	4366	
+%R	95450	4366	
+%R	95451	4366	
+%R	95452	4366	
+%R	95453	4366	
+%R	95454	4366	
+%R	95455	4366	
+%R	95456	4366	
+%R	95457	4366	
+%R	95458	4366	
+%R	95459	4366	
+%R	95460	4366	
+%R	95461	4366	
+%R	95462	4366	
+%R	95463	4366	
+%R	95464	4366	
+%R	95465	4366	
+%R	95466	4366	
+%R	95467	4366	
+%R	95468	4366	
+%R	95469	4366	
+%R	95470	4366	
+%R	95471	4366	
+%R	95472	4366	
+%R	95473	4366	
+%R	95474	4366	
+%R	95475	4366	
+%R	95476	4366	
+%R	95477	4366	
+%R	95478	4366	
+%R	95479	4366	
+%R	95480	4366	
+%R	95481	4366	
+%R	95482	4366	
+%R	95483	4366	
+%R	95484	4366	
+%R	95485	4366	
+%R	95486	4366	
+%R	95487	4366	
+%R	95488	4366	
+%R	95489	4366	
+%R	95490	4366	
+%R	95491	4366	
+%R	95492	4366	
+%R	95493	4366	
+%R	95494	4366	
+%R	95495	4366	
+%R	95496	4366	
+%R	95497	4366	
+%R	95498	4366	
+%R	95499	4366	
+%R	95500	4366	
+%R	95501	4366	
+%R	95502	4366	
+%R	95503	4366	
+%R	95504	4366	
+%R	95505	4366	
+%R	95506	4366	
+%R	95507	4366	
+%R	95508	4366	
+%R	95509	4366	
+%T	TASKFIN
+%F	fin_dates_id	task_id	proj_id	act_work_qty	act_work_cost	act_equip_qty	act_equip_cost	act_mat_cost	act_expense_cost	bcwp	perfm_work_qty	bcws	sched_work_qty
+%R	202	95444	4366	65	3575.0000	0	0.0000	0.0000	0.0000	3252.4800	59.136	4620.0000	84
+%R	202	95482	4366	93	5115.0000	0	0.0000	0.0000	0.0000	5895.1200	107.184	4620.0000	84
+%R	202	95497	4366	159.999999	8533.3333	0	0.0000	0.0000	323.8095	6920.0000	126	7249.5238	132
+%R	202	95498	4366	315	14175.0000	0	0.0000	0.0000	476.1905	16436.0000	352.8	17330.4762	372
+%R	203	95444	4366	85	4675.0000	0	0.0000	0.0000	0.0000	5691.8400	103.488	5060.0000	92
+%R	203	95465	4366	1	55.0000	0	0.0000	0.0000	0.0000	0.0000	0	0.0000	0
+%R	203	95482	4366	92	5060.0000	0	0.0000	0.0000	0.0000	6431.0400	116.928	5060.0000	92
+%R	203	95495	4366	74	4070.0000	0	0.0000	0.0000	0.0000	3465.0000	63	3300.0000	60
+%R	203	95496	4366	57	5415.0000	0	0.0000	0.0000	0.0000	5665.8000	59.64	5700.0000	60
+%R	203	95497	4366	320	17066.6667	0	0.0000	0.0000	476.1905	20760.0000	378	20430.4762	372
+%R	204	95443	4366	22	1210.0000	0	0.0000	0.0000	0.0000	1478.4000	26.88	1430.0000	26
+%R	204	95444	4366	50	2750.0000	0	0.0000	0.0000	0.0000	2439.3600	44.352	1650.0000	30
+%R	204	95464	4366	13	715.0000	0	0.0000	0.0000	0.0000	831.6000	15.12	968.0000	17.6
+%R	204	95465	4366	18	990.0000	0	0.0000	0.0000	0.0000	924.0000	16.8	924.0000	16.8
+%R	204	95477	4366	10	550.0000	0	0.0000	0.0000	0.0000	369.6000	6.72	44.0000	0.8
+%R	204	95478	4366	48	2640.0000	0	0.0000	0.0000	0.0000	2772.0000	50.4	2772.0000	50.4
+%R	204	95479	4366	16	880.0000	0	0.0000	0.0000	0.0000	924.0000	16.8	924.0000	16.8
+%R	204	95482	4366	0	0.0000	0	0.0000	0.0000	0.0000	0.0000	0	660.0000	12
+%R	204	95494	4366	133	9310.0000	0	0.0000	0.0000	0.0000	9878.4000	141.12	9520.0000	136
+%R	204	95495	4366	21	1155.0000	0	0.0000	0.0000	0.0000	1155.0000	21	1320.0000	24
+%R	204	95496	4366	30	2850.0000	0	0.0000	0.0000	0.0000	2314.2000	24.36	2280.0000	24
+%R	205	95442	4366	46	2530.0000	0	0.0000	0.0000	0.0000	2772.0000	50.4	2772.0000	50.4
+%R	205	95443	4366	6	330.0000	0	0.0000	0.0000	0.0000	369.6000	6.72	418.0000	7.6
+%R	205	95463	4366	45	2475.0000	0	0.0000	0.0000	0.0000	2772.0000	50.4	2772.0000	50.4
+%R	205	95464	4366	32	1760.0000	0	0.0000	0.0000	0.0000	1940.4000	35.28	1804.0000	32.8
+%R	205	95467	4366	0	0.0000	0	0.0000	0.0000	0.0000	0.0000	0	96.0000	1.6
+%R	205	95477	4366	90	4950.0000	0	0.0000	0.0000	0.0000	4250.4000	77.28	4576.0000	83.2
+%R	205	95481	4366	10	600.0000	0	0.0000	0.0000	0.0000	504.0000	8.4	96.0000	1.6
+%R	205	95487	4366	0	0.0000	0	0.0000	0.0000	0.0000	2318.4000	38.64	0.0000	0
+%R	205	95489	4366	52	3120.0000	0	0.0000	0.0000	0.0000	2822.4000	47.04	3120.0000	52
+%R	205	95493	4366	120	8400.0000	0	0.0000	0.0000	0.0000	8467.2000	120.96	9520.0000	136
+%R	205	95494	4366	24	1680.0000	0	0.0000	0.0000	0.0000	1881.6000	26.88	2240.0000	32
+%R	206	95467	4366	160	9600.0000	0	0.0000	0.0000	0.0000	10080.0000	168	9984.0000	166.4
+%R	206	95481	4366	170	10200.0000	0	0.0000	0.0000	0.0000	9576.0000	159.6	9984.0000	166.4
+%R	206	95488	4366	55	3300.0000	0	0.0000	0.0000	0.0000	3024.0000	50.4	3024.0000	50.4
+%R	206	95489	4366	110	6600.0000	0	0.0000	0.0000	0.0000	7257.6000	120.96	6960.0000	116
+%R	206	95490	4366	17.6	1056.0000	0	0.0000	0.0000	0.0000	0.0000	0	1056.0000	17.6
+%R	206	95493	4366	170	11900.0000	0	0.0000	0.0000	0.0000	12700.8000	181.44	11648.0000	166.4
+%R	206	95501	4366	0	0.0000	0	0.0000	0.0000	0.0000	-1929.7778	-37.333333	0.0000	0
+%R	207	95487	4366	56.4	3384.0000	0	0.0000	0.0000	0.0000	0.0000	0	2544.0000	42.4
+%R	207	95490	4366	133.6	8016.0000	0	0.0000	0.0000	0.0000	7711.2000	128.52	8016.0000	133.6
+%R	208	95487	4366	170	10200.0000	0	0.0000	0.0000	0.0000	10785.6000	179.76	10080.0000	168
+%R	208	95501	4366	0	0.0000	0	0.0000	0.0000	0.0000	1929.7778	37.333333	0.0000	0
+%R	209	95487	4366	160	9600.0000	0	0.0000	0.0000	0.0000	10080.0000	168	10560.0000	176
+%T	TASKMEMO
+%F	memo_id	task_id	memo_type_id	proj_id	task_memo
+%R	25530	95471	628	4366	<HTML><BODY bgColor=#ffffff><P>Room 100</P><OL>  <LI>Paint on Door knob   <LI>one&nbsp;suspended ceiling panel broken   <LI>Wrong color carpet, color should be ""gun metal gray""</LI></OL><P>Room 101</P><OL>  <LI>No paint on back wall, needs to be painted</LI></OL><P>Room 204</P><OL>  <LI>No shelves installed yet</LI></OL><P>Room B-7</P><OL>  <LI>Crack in sink, needs to be replaced   <LI>Partitions not painted, should be pink</LI></OL><!-- end content --></BODY></HTML>
+%R	25532	95495	23	4366	<HTML><BODY bgColor=#ffffff>Grading and soil conditions will slow this operation.&nbsp; Check estimate.&nbsp; Also, Plumber availability is limited for this work.</BODY></HTML>
+%T	TASKNOTE
+%F	task_id	proj_id	task_notes
+%R	95439	4366	
+%R	95440	4366	
+%R	95441	4366	
+%R	95442	4366	
+%R	95443	4366	
+%R	95444	4366	
+%R	95445	4366	
+%R	95446	4366	
+%R	95447	4366	
+%R	95448	4366	
+%R	95449	4366	
+%R	95450	4366	
+%R	95451	4366	
+%R	95452	4366	
+%R	95453	4366	
+%R	95454	4366	
+%R	95455	4366	
+%R	95456	4366	
+%R	95457	4366	
+%R	95458	4366	
+%R	95459	4366	
+%R	95460	4366	
+%R	95461	4366	
+%R	95462	4366	
+%R	95463	4366	
+%R	95464	4366	
+%R	95465	4366	
+%R	95466	4366	
+%R	95467	4366	
+%R	95468	4366	
+%R	95469	4366	
+%R	95470	4366	
+%R	95471	4366	
+%R	95472	4366	
+%R	95473	4366	
+%R	95474	4366	
+%R	95475	4366	
+%R	95476	4366	
+%R	95477	4366	
+%R	95478	4366	
+%R	95479	4366	
+%R	95480	4366	
+%R	95481	4366	
+%R	95482	4366	
+%R	95483	4366	
+%R	95484	4366	
+%R	95485	4366	
+%R	95486	4366	
+%R	95487	4366	
+%R	95488	4366	
+%R	95489	4366	
+%R	95490	4366	
+%R	95491	4366	
+%R	95492	4366	
+%R	95493	4366	
+%R	95494	4366	
+%R	95495	4366	
+%R	95496	4366	
+%R	95497	4366	
+%R	95498	4366	
+%R	95499	4366	
+%R	95500	4366	
+%R	95501	4366	
+%R	95502	4366	
+%R	95503	4366	
+%R	95504	4366	
+%R	95505	4366	
+%R	95506	4366	
+%R	95507	4366	
+%R	95508	4366	
+%R	95509	4366	
+%T	TASKPRED
+%F	task_pred_id	task_id	pred_task_id	proj_id	pred_proj_id	pred_type	lag_hr_cnt	comments	float_path	aref	arls
+%R	32638	95448	95439	4366	4366	PR_FS	0			2011-11-03 08:48	2012-09-03 08:35
+%R	32639	95452	95439	4366	4366	PR_FS	0			2011-11-03 08:48	2012-09-03 08:35
+%R	32640	95470	95459	4366	4366	PR_FS	0			2012-01-26 10:24	2012-09-05 09:23
+%R	32641	95459	95461	4366	4366	PR_FS	0			2011-12-22 16:12	2012-07-18 13:35
+%R	32642	95462	95461	4366	4366	PR_FF	0			2011-11-22 16:12	2012-07-18 13:35
+%R	32643	95482	95479	4366	4366	PR_FS	0			2011-05-01 08:00	2012-02-27 13:35
+%R	32644	95492	95490	4366	4366	PR_FS	0			2011-05-01 08:00	2011-10-21 10:11
+%R	32645	95494	95493	4366	4366	PR_FS	0			2011-05-01 08:00	2011-10-21 10:11
+%R	32646	95506	95504	4366	4366	PR_FS	0			2011-09-12 13:48	2012-03-01 15:59
+%R	32647	95452	95505	4366	4366	PR_FS	0			2011-11-23 09:48	2012-09-03 08:35
+%R	32648	95441	95443	4366	4366	PR_FS	0			2011-05-01 08:00	2011-05-02 08:00
+%R	32649	95447	95444	4366	4366	PR_FS	0			2012-08-21 10:11	2012-08-09 10:11
+%R	32650	95439	95454	4366	4366	PR_FS	0			2011-11-03 08:48	2012-09-03 08:35
+%R	32651	95445	95454	4366	4366	PR_FS	0			2011-11-03 08:48	2012-07-05 08:35
+%R	32652	95457	95456	4366	4366	PR_FS	0			2012-03-09 15:24	2012-08-31 08:35
+%R	32653	95456	95459	4366	4366	PR_FS	0			2012-01-26 10:24	2012-07-18 13:35
+%R	32654	95469	95468	4366	4366	PR_FS	0			2011-05-01 08:00	2012-05-29 15:59
+%R	32655	95462	95469	4366	4366	PR_FS	0			2011-12-29 10:24	2012-06-19 13:35
+%R	32656	95473	95472	4366	4366	PR_FS	0			2013-01-07 10:59	2013-01-07 10:59
+%R	32657	95483	95475	4366	4366	PR_FS	0			2012-11-08 08:47	2012-12-03 09:23
+%R	32658	95471	95476	4366	4366	PR_FS	0			2012-12-21 15:59	2013-01-01 09:23
+%R	32659	95493	95492	4366	4366	PR_SS	0			2011-05-01 08:00	2011-10-21 10:11
+%R	32660	95454	95506	4366	4366	PR_SS	56			2011-09-20 13:48	2012-03-29 08:35
+%R	32661	95505	95506	4366	4366	PR_FS	0			2011-10-25 08:48	2012-04-30 15:59
+%R	32662	95443	95442	4366	4366	PR_FS	0			2011-05-01 08:00	2011-05-02 08:00
+%R	32663	95459	95462	4366	4366	PR_FS	0			2012-01-27 10:24	2012-07-18 13:35
+%R	32664	95450	95471	4366	4366	PR_FS	0			2013-01-04 08:48	2013-01-03 10:11
+%R	32665	95476	95483	4366	4366	PR_FS	0			2012-12-17 14:23	2012-12-25 16:47
+%R	32666	95471	95486	4366	4366	PR_FS	0			2013-01-03 09:23	2013-01-01 09:23
+%R	32667	95488	95490	4366	4366	PR_FS	0			2011-05-01 08:00	2011-05-02 08:00
+%R	32668	95499	95501	4366	4366	PR_FS	0			2011-05-27 08:00	2011-11-17 10:11
+%R	32669	95451	95447	4366	4366	PR_FS	0			2012-08-23 15:11	2012-08-23 15:11
+%R	32670	95440	95448	4366	4366	PR_FS	0			2012-09-06 08:48	2012-09-05 09:23
+%R	32671	95456	95455	4366	4366	PR_SS	40			2011-11-16 08:48	2012-07-09 11:47
+%R	32672	95447	95459	4366	4366	PR_FS	0			2012-01-26 10:24	2012-08-09 10:11
+%R	32673	95453	95459	4366	4366	PR_FS	0			2012-01-26 10:24	2012-12-25 16:47
+%R	32674	95461	95460	4366	4366	PR_FS	0			2011-12-16 14:36	2012-07-12 10:59
+%R	32675	95479	95478	4366	4366	PR_FS	0			2011-05-01 08:00	2012-02-27 13:35
+%R	32676	95477	95481	4366	4366	PR_FS	0			2011-05-01 08:00	2012-02-27 13:35
+%R	32677	95486	95483	4366	4366	PR_FS	0			2012-12-17 14:23	2012-12-17 14:23
+%R	32678	95490	95487	4366	4366	PR_FS	0			2011-05-01 08:00	2011-05-02 08:00
+%R	32679	95442	95489	4366	4366	PR_FS	0			2011-05-01 08:00	2011-05-02 08:00
+%R	32680	95466	95490	4366	4366	PR_FS	0			2011-05-01 08:00	2012-05-29 15:59
+%R	32681	95480	95490	4366	4366	PR_FS	0			2011-05-01 08:00	2012-02-27 13:35
+%R	32682	95501	95498	4366	4366	PR_FS	0			2011-05-12 13:00	2011-11-02 15:11
+%R	32683	95508	95507	4366	4366	PR_FS	0			2011-11-23 09:48	2012-05-29 15:59
+%R	32684	95453	95440	4366	4366	PR_FS	0			2012-09-05 09:23	2012-12-25 16:47
+%R	32685	95470	95440	4366	4366	PR_FS	0			2012-09-05 09:23	2012-09-05 09:23
+%R	32686	95446	95445	4366	4366	PR_FS	0			2011-12-05 09:48	2012-08-03 08:35
+%R	32687	95464	95463	4366	4366	PR_FS	0			2011-05-01 08:00	2012-05-29 15:59
+%R	32688	95468	95465	4366	4366	PR_FS	0			2011-05-01 08:00	2012-05-29 15:59
+%R	32689	95458	95469	4366	4366	PR_FS	0			2011-12-29 10:24	2013-01-11 13:35
+%R	32690	95508	95505	4366	4366	PR_FS	0			2011-11-23 09:48	2012-05-29 15:59
+%R	32691	95509	95506	4366	4366	PR_FS	0			2011-10-25 08:48	2012-04-16 10:59
+%R	32692	95457	95447	4366	4366	PR_FS	0			2012-08-23 15:11	2012-08-31 08:35
+%R	32693	95483	95449	4366	4366	PR_FS	0			2012-11-06 14:23	2012-12-03 09:23
+%R	32694	95472	95450	4366	4366	PR_FS	0			2013-01-07 10:59	2013-01-07 10:59
+%R	32695	95440	95452	4366	4366	PR_FS	0			2011-11-28 09:36	2012-09-05 09:23
+%R	32696	95467	95466	4366	4366	PR_FS	0			2011-05-01 08:00	2012-05-29 15:59
+%R	32697	95460	95469	4366	4366	PR_SS	40			2011-12-14 13:48	2012-06-11 13:35
+%R	32698	95485	95470	4366	4366	PR_FS	0			2012-10-18 14:23	2012-10-18 14:23
+%R	32699	95481	95480	4366	4366	PR_FS	0			2011-05-01 08:00	2012-02-27 13:35
+%R	32700	95449	95485	4366	4366	PR_SS	64			2012-10-30 14:23	2012-09-28 14:23
+%R	32701	95475	95485	4366	4366	PR_SS	64			2012-10-30 14:23	2012-09-27 13:00
+%R	32702	95483	95485	4366	4366	PR_FS	0			2012-12-04 10:23	2012-12-03 09:23
+%R	32703	95487	95491	4366	4366	PR_FS	0			2011-05-01 08:00	2011-05-02 08:00
+%R	32704	95497	95496	4366	4366	PR_FS	0			2011-05-01 08:00	2011-10-21 10:11
+%R	32705	95503	95499	4366	4366	PR_FS	0			2011-06-03 09:36	2011-11-23 11:47
+%R	32706	95502	95503	4366	4366	PR_FS	0			2011-08-02 09:36	2013-01-11 13:35
+%R	32707	95469	95508	4366	4366	PR_FS	0			2011-12-07 13:48	2012-05-29 15:59
+%R	32708	95508	95509	4366	4366	PR_FS	0			2011-12-08 14:48	2012-05-29 15:59
+%R	32709	95444	95441	4366	4366	PR_FS	0			2011-05-01 08:00	2011-05-02 08:00
+%R	32710	95455	95445	4366	4366	PR_SS	32			2011-11-09 08:48	2012-06-05 13:35
+%R	32711	95471	95453	4366	4366	PR_FS	0			2012-09-11 10:59	2013-01-01 09:23
+%R	32712	95446	95459	4366	4366	PR_FS	0			2012-01-26 10:24	2012-08-03 08:35
+%R	32713	95465	95464	4366	4366	PR_FS	0			2011-05-01 08:00	2012-05-29 15:59
+%R	32714	95484	95470	4366	4366	PR_SS	56			2012-09-14 09:23	2012-10-23 09:23
+%R	32715	95478	95477	4366	4366	PR_FS	0			2011-05-01 08:00	2012-02-27 13:35
+%R	32716	95471	95484	4366	4366	PR_FS	0			2012-09-28 14:23	2013-01-01 09:23
+%R	32717	95489	95488	4366	4366	PR_FS	0			2011-05-01 08:00	2011-05-02 08:00
+%R	32718	95496	95494	4366	4366	PR_FS	0			2011-05-01 08:00	2011-10-21 10:11
+%R	32719	95497	95495	4366	4366	PR_FS	0			2011-05-01 08:00	2011-10-21 10:11
+%R	32720	95500	95499	4366	4366	PR_FS	0			2011-06-03 09:36	2012-02-20 16:17
+%R	32721	95504	95503	4366	4366	PR_FS	0			2011-08-02 09:36	2012-01-20 11:47
+%R	32722	95447	95446	4366	4366	PR_FS	0			2012-02-01 12:00	2012-08-09 10:11
+%R	32723	95448	95451	4366	4366	PR_FS	0			2012-09-04 08:35	2012-09-03 08:35
+%R	32724	95448	95457	4366	4366	PR_FS	0			2012-08-24 15:11	2012-09-03 08:35
+%R	32725	95463	95467	4366	4366	PR_FS	0			2011-05-01 08:00	2012-05-29 15:59
+%R	32726	95474	95473	4366	4366	PR_FS	0			2013-01-11 13:35	2013-01-11 13:35
+%R	32727	95483	95482	4366	4366	PR_FS	0			2012-02-13 14:48	2012-12-03 09:23
+%R	32728	95495	95494	4366	4366	PR_FS	0			2011-05-01 08:00	2011-10-21 10:11
+%R	32729	95498	95497	4366	4366	PR_FS	0			2011-05-01 08:00	2011-10-21 10:11
+%R	32730	95507	95506	4366	4366	PR_FS	0			2011-10-25 08:48	2012-04-30 15:59
+%R	40098	95128	95500	4357	4366	PR_FS	0			2011-06-02 09:36	2012-05-15 14:41
+%R	40099	92116	95492	3940	4366	PR_SS	0			2011-05-01 08:00	
+%R	40101	92099	95481	3940	4366	PR_FS	0			2011-05-01 08:00	2012-04-16 10:29
+%R	40103	92123	95500	3940	4366	PR_FS	0			2011-06-02 09:36	2012-02-20 16:17
+%R	40106	92144	95457	3940	4366	PR_FS	0			2012-08-24 15:11	2012-12-05 08:53
+%R	40107	92164	95508	3940	4366	PR_FS	0			2011-12-07 13:48	2012-08-27 10:29
+%R	40109	92155	95486	3940	4366	PR_FS	0			2013-01-03 09:23	2013-06-03 13:05
+%R	65248	124000	95492	4515	4366	PR_SS	0			2011-05-01 08:00	
+%R	65250	123983	95481	4515	4366	PR_FS	0			2011-05-01 08:00	2012-04-16 10:29
+%R	65252	124007	95500	4515	4366	PR_FS	0			2011-06-02 09:36	2012-02-20 16:17
+%R	65255	124028	95457	4515	4366	PR_FS	0			2012-08-24 15:11	2012-12-05 08:53
+%R	65256	124048	95508	4515	4366	PR_FS	0			2011-12-07 13:48	2012-08-27 10:29
+%R	65258	124039	95486	4515	4366	PR_FS	0			2013-01-03 09:23	2013-06-03 13:05
+%T	TASKPROC
+%F	proc_id	task_id	proj_id	seq_num	proc_name	complete_flag	proc_wt	complete_pct	proc_descr
+%R	32484	95447	4366	1	(New step)	N	1	0	<html>  <head>  </head>  <body>      </body></html>
+%T	TASKRSRC
+%F	taskrsrc_id	task_id	proj_id	cost_qty_link_flag	role_id	acct_id	rsrc_id	pobs_id	skill_level	remain_qty	target_qty	remain_qty_per_hr	target_lag_drtn_hr_cnt	target_qty_per_hr	act_ot_qty	act_reg_qty	relag_drtn_hr_cnt	ot_factor	cost_per_qty	target_cost	act_reg_cost	act_ot_cost	remain_cost	act_start_date	act_end_date	restart_date	reend_date	target_start_date	target_end_date	rem_late_start_date	rem_late_end_date	rollup_dates_flag	target_crv	remain_crv	actual_crv	ts_pend_act_end_flag	guid	rate_type	act_this_per_cost	act_this_per_qty	curv_id	rsrc_type	cost_per_qty_source_type	create_user	create_date	has_rsrchours	taskrsrc_sum_id
+%R	73008	95442	4366	Y	1170	690	6609		3	0	50.4	0.5	0	0.5	0	46	0			2772.0000	2530.0000	0.0000	0.0000	2011-01-07 13:00	2011-01-24 08:48			2011-01-11 13:00	2011-01-28 08:48			Y				N	bfV0BgWqS76gGSl8qvMexA	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73009	95443	4366	Y	1170	690	6609		3	0	33.6	0.5	0	0.5	0	28	0			1848.0000	1540.0000	0.0000	0.0000	2011-01-28 08:48	2011-02-08 13:00			2011-01-28 08:48	2011-02-09 12:00			Y				N	MeJQHB5YSTSQVu+3zBk6RA	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73010	95444	4366	Y	1170	690	6609		3	1250	1478.4	0.46883498	0	0.5	0	200	0			81312.0000	11000.0000	0.0000	68750.0000	2011-02-22 08:00		2011-05-02 08:00	2012-08-21 10:11	2011-02-15 08:00	2012-07-26 12:48	2011-05-02 08:00	2012-08-09 10:11	Y				N	rgePOSuLSImia2tota+ivw	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73011	95445	4366	Y	1175	690	6650		3	168	168	1	0	1	0	0	0			7392.0000	0.0000	0.0000	7392.0000			2011-11-03 08:48	2011-12-05 09:48	2011-11-03 08:48	2011-12-05 09:48	2012-07-05 08:35	2012-08-03 08:35	Y				N	8SZNEGzKQ0SetAS/3y+TNw	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73012	95446	4366	Y	1175	690	6650		3	33.6	33.6	1	0	1	0	0	0			1478.4000	0.0000	0.0000	1478.4000			2012-01-26 10:24	2012-02-01 12:00	2012-01-26 10:24	2012-02-01 12:00	2012-08-03 08:35	2012-08-09 10:11	Y				N	RfDtJDSxSzqp7Z/ReNTZ4A	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73013	95447	4366	Y	1175	690	6588		3	84	84	1	0	1	0	0	0			5040.0000	0.0000	0.0000	5040.0000			2012-08-09 10:11	2012-08-23 15:11	2012-08-09 10:11	2012-08-23 15:11	2012-08-09 10:11	2012-08-23 15:11	Y				N	5xfI/+ezT7KcyLqPfxKlPQ	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73014	95448	4366	Y	1175	690	6588		3	16.8	16.8	1	0	1	0	0	0		60.0000	1008.0000	0.0000	0.0000	1008.0000			2012-09-04 08:00	2012-09-06 08:48	2012-09-04 08:00	2012-09-06 08:48	2012-09-03 08:35	2012-09-05 09:23	Y				N	Iv9/BtdzQEC5XFqnaQ0TsA	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73015	95450	4366	Y	1175	690	6588		3	16.8	16.8	1	0	1	0	0	0			1008.0000	0.0000	0.0000	1008.0000			2013-01-03 10:11	2013-01-07 10:59	2013-01-03 10:11	2013-01-07 10:59	2013-01-03 10:11	2013-01-07 10:59	Y				N	z5GlzwGtR6mjhZmIoQPCSQ	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73016	95451	4366	Y	1175	690	6585		3	50.4	50.4	1	0	1	0	0	0			4788.0000	0.0000	0.0000	4788.0000			2012-08-23 15:11	2012-09-04 08:35	2012-08-23 15:11	2012-09-04 08:35	2012-08-23 15:11	2012-09-03 08:35	Y				N	lNe0iHxBRiuVBhnlGivq2A	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73017	95451	4366	Y	1175	690	6650		3	50.4	50.4	1	0	1	0	0	0			2217.6000	0.0000	0.0000	2217.6000			2012-08-23 15:11	2012-09-04 08:35	2012-08-23 15:11	2012-09-04 08:35	2012-08-23 15:11	2012-09-03 08:35	Y				N	ekvuEVjKQqmFIXN9mKKqww	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73018	95451	4366	Y	1175	690	6588		3	16.8	16.8	0.33333333	0	0.33333333	0	0	0			1008.0000	0.0000	0.0000	1008.0000			2012-08-23 15:11	2012-09-04 08:35	2012-08-23 15:11	2012-09-04 08:35	2012-08-23 15:11	2012-09-03 08:35	Y				N	sRR8LlnwTmyaRdutMYlQEw	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73019	95452	4366	Y	1175	690	6583		3	16.8	16.8	1	0	1	0	0	0			1764.0000	0.0000	0.0000	1764.0000			2011-11-23 08:48	2011-11-28 09:36	2011-11-23 08:48	2011-11-28 09:36	2012-09-03 08:35	2012-09-05 09:23	Y				N	3kKHmjGgRJeJnMxE3w9ycw	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73020	95453	4366	Y	1175	690	6583		3	33.6	33.6	1	0	1	0	0	0			3528.0000	0.0000	0.0000	3528.0000			2012-09-05 09:23	2012-09-11 10:59	2012-09-05 09:23	2012-09-11 10:59	2012-12-25 16:47	2013-01-01 09:23	Y				N	r7MWiSREQQq0RFuAq7YUNw	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73021	95454	4366	Y	1175	690	6588		3	252	252	1	0	1	0	0	0			15120.0000	0.0000	0.0000	15120.0000			2011-09-20 13:48	2011-11-03 08:48	2011-09-20 13:48	2011-11-03 08:48	2012-05-22 13:35	2012-07-05 08:35	Y				N	ovJbimiNQViVE1lcv0I9uQ	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73022	95455	4366	Y	1172	690			3	16.8	16.8	1	0	1	0	0	0	0		1680.0000	0.0000	0.0000	1680.0000			2011-11-09 08:48	2011-11-11 09:36	2011-11-09 08:48	2011-11-11 09:36	2012-07-11 13:35	2012-07-13 14:23	Y				N	xO9zfBMuTfqDgJjaDggYyw	COST_PER_QTY	0.0000	0		RT_Labor	ST_Custom	admin1	2010-02-08 14:59		
+%R	73023	95455	4366	Y	1175	690	6590		3	16.8	16.8	1	0	1	0	0	0			924.0000	0.0000	0.0000	924.0000			2011-11-09 08:48	2011-11-11 09:36	2011-11-09 08:48	2011-11-11 09:36	2012-07-11 13:35	2012-07-13 14:23	Y				N	IcigYunhSjq7oIRWRJJ4qw	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73024	95456	4366	Y	1175	690	6585		3	252	252	1	0	1	0	0	0			23940.0000	0.0000	0.0000	23940.0000			2012-01-26 10:24	2012-03-09 15:24	2012-01-26 10:24	2012-03-09 15:24	2012-07-18 13:35	2012-08-31 08:35	Y				N	OpVNTbSFQMuZx2Oi+ZZwYA	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73025	95460	4366	Y	1175	690	6591		3	16.8	16.8	1	0	1	0	0	0			1125.6000	0.0000	0.0000	1125.6000			2011-12-14 13:48	2011-12-16 14:36	2011-12-14 13:48	2011-12-16 14:36	2012-07-10 10:11	2012-07-12 10:59	Y				N	3oXaz2v4Qr2XjiafaFqYYw	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73026	95461	4366	Y	1175	690	6591		3	33.6	33.6	1	0	1	0	0	0			2251.2000	0.0000	0.0000	2251.2000			2011-12-16 14:36	2011-12-22 16:12	2011-12-16 14:36	2011-12-22 16:12	2012-07-12 10:59	2012-07-18 13:35	Y				N	faDLINcHT7aaFMykt2kEWQ	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73027	95462	4366	Y	1175	690	6593		3	168	168	1	0	1	0	0	0			5880.0000	0.0000	0.0000	5880.0000			2011-12-28 10:24	2012-01-27 10:24	2011-12-28 10:24	2012-01-27 10:24	2012-06-19 13:35	2012-07-18 13:35	Y				N	MZeAxjdRR8qIdCn1vmWomQ	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73028	95463	4366	Y	1170	690	6609		3	0	50.4	0.5	0	0.5	0	45	0			2772.0000	2475.0000	0.0000	0.0000	2011-01-05 08:00	2011-01-24 13:48			2011-01-03 08:00	2011-01-19 13:48			Y				N	VY43A3w0S86NjHVpqY2dXQ	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73029	95464	4366	Y	1170	690	6609		3	0	50.4	0.44642857	0	0.5	0	45	0			2772.0000	2475.0000	0.0000	0.0000	2011-01-19 13:48	2011-02-07 09:36			2011-01-19 13:48	2011-02-07 09:36			Y				N	ebwIlB2hRUWha+ZGiPkjEQ	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73030	95465	4366	Y	1170	690	6609		3	0	16.8	0.5	0	0.5	0	19	0			924.0000	1045.0000	0.0000	0.0000	2011-02-23 08:00	2011-03-08 09:36			2011-03-01 08:00	2011-03-07 09:36			Y				N	RVNTVhaNSv+rLHyZTFMbJg	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73031	95467	4366	Y		690	6601			0	168	1	0	1	0	160	0			10080.0000	9600.0000	0.0000	0.0000	2010-12-03 09:36	2010-12-30 09:36			2010-12-03 09:36	2011-01-05 09:36			Y				N	SGFtv2hCTI+3XZszTAPWDg	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73032	95469	4366	Y	1175		6593		3	117.6	117.6	1	0	1	0	0	0			4116.0000	0.0000	0.0000	4116.0000			2011-12-07 13:48	2011-12-29 10:24	2011-12-07 13:48	2011-12-29 10:24	2012-05-29 15:59	2012-06-19 13:35	Y				N	uV/BcKueTCerlX6gYVhz7g	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73033	95470	4366	Y	1175	690	6591		3	252	252	1	0	1	0	0	0			16884.0000	0.0000	0.0000	16884.0000			2012-09-05 09:23	2012-10-18 14:23	2012-09-05 09:23	2012-10-18 14:23	2012-09-05 09:23	2012-10-18 14:23	Y				N	DqVLcCzpTEWcMLamDXNS7w	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73034	95471	4366	Y	1175	690	6591		3	16.8	16.8	1	0	1	0	0	0		67.0000	1125.6000	0.0000	0.0000	1125.6000			2013-01-02 08:00	2013-01-04 08:48	2013-01-02 08:00	2013-01-04 08:48	2013-01-01 09:23	2013-01-03 10:11	Y				N	GzL+QxXxR9S9ur8VVLdxRA	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73035	95471	4366	Y	1175	690	6593		3	16.8	16.8	1	0	1	0	0	0		35.0000	588.0000	0.0000	0.0000	588.0000			2013-01-02 08:00	2013-01-04 08:48	2013-01-02 08:00	2013-01-04 08:48	2013-01-01 09:23	2013-01-03 10:11	Y				N	jDJP+9kcQbu8whPjkTMUvQ	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73036	95471	4366	Y	1175	690	6878		3	5.6	5.6	1	0	1	0	0	0		70.0000	392.0000	0.0000	0.0000	392.0000			2013-01-02 08:00	2013-01-02 14:36	2013-01-02 08:00	2013-01-02 14:36	2013-01-02 13:35	2013-01-03 10:11	Y				N	NUDZJJ2oT/ap9LLQcZW3TQ	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73037	95473	4366	Y	1175	690	6878		3	11.2	11.2	1	0	1	0	0	0			784.0000	0.0000	0.0000	784.0000			2013-01-07 10:59	2013-01-08 15:11	2013-01-07 10:59	2013-01-08 15:11	2013-01-10 09:23	2013-01-11 13:35	Y				N	8aXDBfxPRguCxdyjQenXOw	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73038	95473	4366	Y	1175	690	6591		3	33.6	33.6	1	0	1	0	0	0			2251.2000	0.0000	0.0000	2251.2000			2013-01-07 10:59	2013-01-11 13:35	2013-01-07 10:59	2013-01-11 13:35	2013-01-07 10:59	2013-01-11 13:35	Y				N	eRpNQbHKR9etiNv4hgSJmg	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73039	95473	4366	Y	1175	690	6593		3	33.6	33.6	1	0	1	0	0	0			1176.0000	0.0000	0.0000	1176.0000			2013-01-07 10:59	2013-01-11 13:35	2013-01-07 10:59	2013-01-11 13:35	2013-01-07 10:59	2013-01-11 13:35	Y				N	V5BAh1k0RmSfchmLnxHKkw	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73040	95475	4366	Y	1171	690			3	50.4	50.4	1	0	1	0	0	0	0		5040.0000	0.0000	0.0000	5040.0000			2012-10-30 14:23	2012-11-08 08:47	2012-10-30 14:23	2012-11-08 08:47	2012-11-22 15:59	2012-12-03 09:23	Y				N	+scnVz9fRwC5rrmiPX9AKg	COST_PER_QTY	0.0000	0		RT_Labor	ST_Custom	admin1	2010-02-08 14:59		
+%R	73041	95475	4366	Y	1175	690	6585		3	50.4	50.4	1	0	1	0	0	0			4788.0000	0.0000	0.0000	4788.0000			2012-10-30 14:23	2012-11-08 08:47	2012-10-30 14:23	2012-11-08 08:47	2012-11-22 15:59	2012-12-03 09:23	Y				N	w/Qq0u9jSiqEAoY6Dhkjqw	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73042	95476	4366	Y	1175	690	6590		3	33.6	33.6	1	0	1	0	0	0			1848.0000	0.0000	0.0000	1848.0000			2012-12-17 14:23	2012-12-21 15:59	2012-12-17 14:23	2012-12-21 15:59	2012-12-25 16:47	2013-01-01 09:23	Y				N	wZf5Y/BLTYOWYACxncp7pw	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73043	95477	4366	Y	1170	690	6609		3	0	84	6.25	0	0.5	0	100	0			4620.0000	5500.0000	0.0000	0.0000	2011-01-03 09:36	2011-02-08 09:36			2011-01-03 09:36	2011-02-01 09:36			Y				N	MB2851ybR0yn/tuxyvHnQA	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73044	95478	4366	Y	1170	690	6609		3	0	50.4	0.5	0	0.5	0	48	0			2772.0000	2640.0000	0.0000	0.0000	2011-02-02 08:00	2011-02-18 13:48			2011-03-01 08:00	2011-03-17 12:48			Y				N	cJAmH16RSnyl8UmH2nf8KA	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73045	95479	4366	Y	1170	690	6609		3	0	16.8	0.5	0	0.5	0	16	0			924.0000	880.0000	0.0000	0.0000	2011-02-18 13:48	2011-02-25 15:24			2011-03-17 13:48	2011-03-23 15:24			Y				N	U/vn8vOqR1mOPSC9A2e9pA	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73046	95481	4366	Y		690	6601			0	168	4.375	0	1	0	180	0			10080.0000	10800.0000	0.0000	0.0000	2010-12-03 09:36	2011-01-10 09:36			2010-12-03 09:36	2011-01-05 09:36			Y				N	2Hqak1gKQ9SFW/d2NK9rwA	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73047	95482	4366	Y	1170	690	6609		3	750	974.4	0.46968938	0	0.5	0	185	0			53592.0000	10175.0000	0.0000	41250.0000	2011-03-01 08:00		2011-05-02 08:00	2012-02-13 14:48	2011-03-01 08:00	2012-02-13 13:48	2012-02-27 13:35	2012-12-03 09:23	Y				N	nU0INqR7SUe4pu0RtP3MNg	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73048	95483	4366	Y	1175	690	6587		3	84	84	1	0	1	0	0	0			3780.0000	0.0000	0.0000	3780.0000			2012-12-03 09:23	2012-12-17 14:23	2012-12-03 09:23	2012-12-17 14:23	2012-12-03 09:23	2012-12-17 14:23	Y				N	p055PhmcTLOMfBmASsi4Pw	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73049	95484	4366	Y	1175	690	6878		3	84	84	1	0	1	0	0	0			5880.0000	0.0000	0.0000	5880.0000			2012-09-14 09:23	2012-09-28 14:23	2012-09-14 09:23	2012-09-28 14:23	2012-12-17 14:23	2013-01-01 09:23	Y				N	da7YRN56TvWQXZ+ioOBtJQ	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73050	95485	4366	Y	1175	690	6591		3	252	252	1	0	1	0	0	0			16884.0000	0.0000	0.0000	16884.0000			2012-10-18 14:23	2012-12-04 10:23	2012-10-18 14:23	2012-12-04 10:23	2012-10-18 14:23	2012-12-03 09:23	Y				N	43tBUmPrRI+vj38NXWuVhw	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73051	95486	4366	Y	1175	690	6591		3	84	84	1	0	1	0	0	0			5628.0000	0.0000	0.0000	5628.0000			2012-12-17 14:23	2013-01-03 09:23	2012-12-17 14:23	2013-01-03 09:23	2012-12-17 14:23	2013-01-01 09:23	Y				N	nGPzvJisTw6xygp6+zxDKA	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73052	95487	4366	Y		690	6601			0	386.4	1	0	1	0	386.4	0			23184.0000	23184.0000	0.0000	0.0000	2010-09-01 08:00	2010-11-08 10:24			2010-09-01 08:00	2010-11-09 11:24			Y				N	RhDFt4WBTmKRKeODrgg6mw	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73053	95488	4366	Y		690	6601			0	50.4	1	0	1	0	55	0			3024.0000	3300.0000	0.0000	0.0000	2010-12-06 09:36	2010-12-15 13:00			2010-12-03 09:36	2010-12-13 12:00			Y				N	RHvGQI+nTHC5x5u7kQ2zmA	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73054	95489	4366	Y		690	6601			0	168	0.86538462	0	1	0	162	0			10080.0000	9720.0000	0.0000	0.0000	2010-12-13 13:00	2011-01-07 13:00			2010-12-13 13:00	2011-01-13 12:00			Y				N	PLJ4YrXpQOaXHmhqcyTFYw	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73055	95490	4366	Y		690	6601			0	151.2	1	0	1	0	151.2	0			9072.0000	9072.0000	0.0000	0.0000	2010-11-08 10:24	2010-12-03 09:36			2010-11-08 10:24	2010-12-06 09:36			Y				N	zPThxcY0RpKxl3GR5RAcdQ	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73056	95493	4366	Y	1175	690	6600		3	0	302.4	0.88235294	0	1	0	290	0			21168.0000	20300.0000	0.0000	0.0000	2010-12-03 09:36	2011-01-24 08:00			2010-12-03 09:36	2011-01-27 17:00			Y				N	LGcNSHrLS/GEBBNhw7rglQ	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73057	95494	4366	Y	1175	690	6600		3	0	168	0.95588235	0	1	0	157	0			11760.0000	10990.0000	0.0000	0.0000	2011-01-26 08:00	2011-02-24 08:00			2011-01-26 08:00	2011-02-23 17:00			Y				N	dVmttvtXSJSRgts7AzPkNg	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73058	95495	4366	Y	1175	690	6590		3	0	84	0.71428571	0	1	0	95	0			4620.0000	5225.0000	0.0000	0.0000	2011-02-22 08:00	2011-02-28 13:00			2011-03-01 08:00	2011-03-15 11:00			Y				N	1br+5AygTpyxiQM54tsJeQ	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73059	95496	4366	Y	1175	690	6585		3	0	84	0.71428571	0	1	0	87	0			7980.0000	8265.0000	0.0000	0.0000	2011-02-17 08:00	2011-02-25 13:00			2011-03-01 08:00	2011-03-15 11:00			Y				N	EWi6xINST/C6tBXVRH+1uA	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73060	95497	4366	Y	1175	690	6595		3	0	168	1.02941176	0	1	0	160	0			9240.0000	8800.0000	0.0000	0.0000	2011-03-11 13:00	2011-04-11 13:00			2011-03-15 13:00	2011-04-13 13:00			Y				N	WljRNjUMS8mDb/C6t+s4tw	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73061	95497	4366	Y	1175	690	6592		3	0	168	1.02941176	0	1	0	160	0			7560.0000	7200.0000	0.0000	0.0000	2011-03-11 13:00	2011-04-11 13:00			2011-03-15 13:00	2011-04-13 13:00			Y				N	XCqvFrnoSLu9wOt/pVr+Hw	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73062	95497	4366	Y	1175	690	6588		3	0	168	1.02941176	0	1	0	160	0			10080.0000	9600.0000	0.0000	0.0000	2011-03-11 13:00	2011-04-11 13:00			2011-03-15 13:00	2011-04-13 13:00			Y				N	a7ZXSXWgQ72IcqHm0rE/Sw	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73063	95498	4366	Y	1175	690	6595		3	73.333333	168	1.07843137	0	1	0	105	0			9240.0000	5775.0000	0.0000	4033.3333	2011-04-15 13:00		2011-05-02 08:00	2011-05-12 13:00	2011-04-13 13:00	2011-05-12 13:00	2011-10-21 10:11	2011-11-02 15:11	Y				N	LnFTdu3WSqWlENTEwMtSyg	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73064	95498	4366	Y	1175	690	6593		3	73.333333	168	1.07843137	0	1	0	105	0			5880.0000	3675.0000	0.0000	2566.6667	2011-04-15 13:00		2011-05-02 08:00	2011-05-12 13:00	2011-04-13 13:00	2011-05-12 13:00	2011-10-21 10:11	2011-11-02 15:11	Y				N	TW8jhO1mQJSlXq5PyNbDNg	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73065	95498	4366	Y	1175	690	6592		3	73.333333	168	1.07843137	0	1	0	105	0			7560.0000	4725.0000	0.0000	3300.0000	2011-04-15 13:00		2011-05-02 08:00	2011-05-12 13:00	2011-04-13 13:00	2011-05-12 13:00	2011-10-21 10:11	2011-11-02 15:11	Y				N	L0evCMLzQ/2yMfXd9A2ZIQ	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73066	95499	4366	Y	1175	690	6600		3	33.6	33.6	1	0	1	0	0	0			2352.0000	0.0000	0.0000	2352.0000			2011-05-27 08:00	2011-06-03 09:36	2011-05-27 08:00	2011-06-03 09:36	2011-11-17 10:11	2011-11-23 11:47	Y				N	EJ1gzb4GTb6p+GzOAR2HKA	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73067	95499	4366	Y	1175	690	6591		3	33.6	33.6	1	0	1	0	0	0			2251.2000	0.0000	0.0000	2251.2000			2011-05-27 08:00	2011-06-03 09:36	2011-05-27 08:00	2011-06-03 09:36	2011-11-17 10:11	2011-11-23 11:47	Y				N	2NCyauwVQpqTWd1GrwP1CQ	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73068	95501	4366	Y	1175	690	6591		3	84	84	1	0	1	0	0	0			5628.0000	0.0000	0.0000	5628.0000			2011-05-12 13:00	2011-05-27 08:00	2011-05-12 13:00	2011-05-27 08:00	2011-11-02 15:11	2011-11-17 10:11	Y				N	aZp9tYaFRFGjWMMoOZ1eaw	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73069	95501	4366	Y	1175	690	6595		3	84	84	1	0	1	0	0	0			4620.0000	0.0000	0.0000	4620.0000			2011-05-12 13:00	2011-05-27 08:00	2011-05-12 13:00	2011-05-27 08:00	2011-11-02 15:11	2011-11-17 10:11	Y				N	U+gInLY2RRm7ofD9uuJAKA	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73070	95501	4366	Y	1175	690	6592		3	84	84	1	0	1	0	0	0			3780.0000	0.0000	0.0000	3780.0000			2011-05-12 13:00	2011-05-27 08:00	2011-05-12 13:00	2011-05-27 08:00	2011-11-02 15:11	2011-11-17 10:11	Y				N	eVsca/bLQXqyT04JncVOmQ	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73071	95501	4366	Y	1175	690	6593		3	84	84	1	0	1	0	0	0			2940.0000	0.0000	0.0000	2940.0000			2011-05-12 13:00	2011-05-27 08:00	2011-05-12 13:00	2011-05-27 08:00	2011-11-02 15:11	2011-11-17 10:11	Y				N	gFmSJPVvRo2EVxiKRcL3/Q	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73072	95503	4366	Y	1175	690	6595		3	168	168	0.5	0	0.5	0	0	0			9240.0000	0.0000	0.0000	9240.0000			2011-06-02 09:36	2011-08-02 09:36	2011-06-02 09:36	2011-08-02 09:36	2011-11-23 11:47	2012-01-20 11:47	Y				N	Zo36SBwCRc2F2kIkyYXcyg	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73073	95504	4366	Y	1175	690	6595		3	235.2	235.2	1	0	1	0	0	0			12936.0000	0.0000	0.0000	12936.0000			2011-08-01 09:36	2011-09-12 13:48	2011-08-01 09:36	2011-09-12 13:48	2012-01-20 11:47	2012-03-01 15:59	Y				N	DZg9qjUSTX+4CK2NA9+zow	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73074	95505	4366	Y	1175	690	6593		3	168	168	1	0	1	0	0	0			5880.0000	0.0000	0.0000	5880.0000			2011-10-25 08:48	2011-11-23 09:48	2011-10-25 08:48	2011-11-23 09:48	2012-04-30 15:59	2012-05-29 15:59	Y				N	VPVsibKMQwCwX9IMILbMqw	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73075	95506	4366	Y	1175	690	6595		3	126	126	0.5	0	0.5	0	0	0			6930.0000	0.0000	0.0000	6930.0000			2011-09-09 13:48	2011-10-25 08:48	2011-09-09 13:48	2011-10-25 08:48	2012-03-01 15:59	2012-04-16 10:59	Y				N	BvxNYmDQSXywogkLV6MWgg	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73076	95506	4366	Y	1175	690	6593		3	126	126	0.5	0	0.5	0	0	0			4410.0000	0.0000	0.0000	4410.0000			2011-09-09 13:48	2011-10-25 08:48	2011-09-09 13:48	2011-10-25 08:48	2012-03-01 15:59	2012-04-16 10:59	Y				N	u5aa3NNDRC6lsxmEPIKzgw	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73077	95506	4366	Y	1175	690	6592		3	126	126	0.5	0	0.5	0	0	0			5670.0000	0.0000	0.0000	5670.0000			2011-09-09 13:48	2011-10-25 08:48	2011-09-09 13:48	2011-10-25 08:48	2012-03-01 15:59	2012-04-16 10:59	Y				N	+agV9+G+SWWZEizdPP+NUA	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73078	95506	4366	Y	1175	690	6591		3	126	126	0.5	0	0.5	0	0	0			8442.0000	0.0000	0.0000	8442.0000			2011-09-09 13:48	2011-10-25 08:48	2011-09-09 13:48	2011-10-25 08:48	2012-03-01 15:59	2012-04-16 10:59	Y				N	hWLCkqZxQMa1ash0CSWo1w	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73079	95507	4366	Y	1175	690	6595		3	168	168	1	0	1	0	0	0			9240.0000	0.0000	0.0000	9240.0000			2011-10-25 08:48	2011-11-23 09:48	2011-10-25 08:48	2011-11-23 09:48	2012-04-30 15:59	2012-05-29 15:59	Y				N	FZYoSLsXR7mHlStL6VpnDw	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73080	95507	4366	Y	1175	690	6593		3	168	168	1	0	1	0	0	0			5880.0000	0.0000	0.0000	5880.0000			2011-10-25 08:48	2011-11-23 09:48	2011-10-25 08:48	2011-11-23 09:48	2012-04-30 15:59	2012-05-29 15:59	Y				N	Gocb4F4SQAmuwTTgX65lYQ	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73081	95507	4366	Y	1175		6593		3	168	168	1	0	1	0	0	0			5880.0000	0.0000	0.0000	5880.0000			2011-10-25 08:48	2011-11-23 09:48	2011-10-25 08:48	2011-11-23 09:48	2012-04-30 15:59	2012-05-29 15:59	Y				N	snVV/1/1QRSoEb3LU8Z/fw	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73082	95507	4366	Y	1175	690	6592		3	168	168	1	0	1	0	0	0			7560.0000	0.0000	0.0000	7560.0000			2011-10-25 08:48	2011-11-23 09:48	2011-10-25 08:48	2011-11-23 09:48	2012-04-30 15:59	2012-05-29 15:59	Y				N	Bq1F/nXZQFOt9A+n3SLVow	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73083	95507	4366	Y	1175	690	6591		3	168	168	1	0	1	0	0	0			11256.0000	0.0000	0.0000	11256.0000			2011-10-25 08:48	2011-11-23 09:48	2011-10-25 08:48	2011-11-23 09:48	2012-04-30 15:59	2012-05-29 15:59	Y				N	ZbqzS38ySK6nka9/snHzdQ	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73084	95509	4366	Y	1175	690	6595		3	126	126	0.5	0	0.5	0	0	0			6930.0000	0.0000	0.0000	6930.0000			2011-10-25 08:48	2011-12-08 14:48	2011-10-25 08:48	2011-12-08 14:48	2012-04-16 10:59	2012-05-29 15:59	Y				N	y4YX/0zbSo64OZ7zVAGmug	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73085	95509	4366	Y	1175	690	6593		3	126	126	0.5	0	0.5	0	0	0			4410.0000	0.0000	0.0000	4410.0000			2011-10-25 08:48	2011-12-08 14:48	2011-10-25 08:48	2011-12-08 14:48	2012-04-16 10:59	2012-05-29 15:59	Y				N	ZQwQ8KcwTNCsOysTXwwJsw	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73086	95509	4366	Y	1175	690	6592		3	126	126	0.5	0	0.5	0	0	0			5670.0000	0.0000	0.0000	5670.0000			2011-10-25 08:48	2011-12-08 14:48	2011-10-25 08:48	2011-12-08 14:48	2012-04-16 10:59	2012-05-29 15:59	Y				N	r7I9MmLrT4uCf64RanKwVg	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	73087	95509	4366	Y	1175	690	6591		3	126	126	0.5	0	0.5	0	0	0			8442.0000	0.0000	0.0000	8442.0000			2011-10-25 08:48	2011-12-08 14:48	2011-10-25 08:48	2011-12-08 14:48	2012-04-16 10:59	2012-05-29 15:59	Y				N	CHcKZiTlRsKqgcN7j97UgA	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin1	2010-02-08 14:59		
+%R	82741	95448	4366	Y	1175	690	6588		3	16.8	16.8	1	0	1	0	0	0		60.0000	1008.0000	0.0000	0.0000	1008.0000			2012-09-04 08:00	2012-09-06 08:48	2012-09-04 08:00	2012-09-06 08:48			Y				N	6gxCwRBRkZtVn+XmCoy3Io	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin	2011-03-23 11:58		
+%R	82742	95471	4366	Y	1175	690	6591		3	16.8	16.8	1	0	1	0	0	0		67.0000	1125.6000	0.0000	0.0000	1125.6000			2013-01-02 08:00	2013-01-04 08:48	2013-01-02 08:00	2013-01-04 08:48			Y				N	6gxC90bnX8I4mdVrCoy3Io	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin	2011-03-23 11:58		
+%R	82743	95471	4366	Y	1175	690	6593		3	16.8	16.8	1	0	1	0	0	0		35.0000	588.0000	0.0000	0.0000	588.0000			2013-01-02 08:00	2013-01-04 08:48	2013-01-02 08:00	2013-01-04 08:48			Y				N	6gxDDbsUdKx7ioDUCoy3Io	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin	2011-03-23 11:58		
+%R	82744	95471	4366	Y	1175	690	6878		3	5.6	5.6	1	0	1	0	0	0		70.0000	392.0000	0.0000	0.0000	392.0000			2013-01-02 08:00	2013-01-02 14:36	2013-01-02 08:00	2013-01-02 14:36			Y				N	6gxDF7Jqo85CEB2pCoy3Io	COST_PER_QTY	0.0000	0		RT_Labor	ST_Rsrc	admin	2011-03-23 11:58		
+%T	WBSRSRC_QTY
+%F	wbsrsrc_id	week_start	month_start	qty	fin_dates_id1	fin_qty1	fin_dates_id2	fin_qty2
+%R	915	2007-02-04 00:00	2007-02-01 00:00	50.420168				
+%R	915	2007-02-11 00:00	2007-02-01 00:00	50.420168				
+%R	915	2007-02-18 00:00	2007-02-01 00:00	50.420168				
+%R	915	2007-02-25 00:00	2007-02-01 00:00	30.252101				
+%R	915	2007-02-25 00:00	2007-03-01 00:00	20.168067				
+%R	915	2007-03-04 00:00	2007-03-01 00:00	50.420168				
+%R	915	2007-03-11 00:00	2007-03-01 00:00	50.420168				
+%R	915	2007-03-18 00:00	2007-03-01 00:00	50.420168				
+%R	915	2007-03-25 00:00	2007-03-01 00:00	50.420168				
+%R	915	2007-04-01 00:00	2007-04-01 00:00	50.420168				
+%R	915	2007-04-08 00:00	2007-04-01 00:00	50.420168				
+%R	915	2007-04-15 00:00	2007-04-01 00:00	50.420168				
+%R	915	2007-04-22 00:00	2007-04-01 00:00	50.420168				
+%R	915	2007-04-29 00:00	2007-04-01 00:00	10.084034				
+%R	915	2007-04-29 00:00	2007-05-01 00:00	40.336134				
+%R	915	2007-05-06 00:00	2007-05-01 00:00	50.420168				
+%R	915	2007-05-13 00:00	2007-05-01 00:00	50.420168				
+%R	915	2007-05-20 00:00	2007-05-01 00:00	50.420168				
+%R	915	2007-05-27 00:00	2007-05-01 00:00	40.336134				
+%R	915	2007-05-27 00:00	2007-06-01 00:00	10.084034				
+%R	915	2007-06-03 00:00	2007-06-01 00:00	50.420168				
+%R	915	2007-06-10 00:00	2007-06-01 00:00	50.420168				
+%R	915	2007-06-17 00:00	2007-06-01 00:00	50.420168				
+%R	915	2007-06-24 00:00	2007-06-01 00:00	50.420168				
+%R	915	2007-07-01 00:00	2007-07-01 00:00	50.420168				
+%R	915	2007-07-08 00:00	2007-07-01 00:00	50.420168				
+%R	915	2007-07-15 00:00	2007-07-01 00:00	50.420168				
+%R	915	2007-07-22 00:00	2007-07-01 00:00	50.420168				
+%R	915	2007-07-29 00:00	2007-07-01 00:00	20.168067				
+%R	915	2007-07-29 00:00	2007-08-01 00:00	30.252101				
+%R	915	2007-08-05 00:00	2007-08-01 00:00	50.420168				
+%R	915	2007-08-12 00:00	2007-08-01 00:00	50.420168				
+%R	915	2007-08-19 00:00	2007-08-01 00:00	50.420168				
+%R	915	2007-08-26 00:00	2007-08-01 00:00	50.420168				
+%R	915	2007-09-02 00:00	2007-09-01 00:00	50.420168				
+%R	915	2007-09-09 00:00	2007-09-01 00:00	50.420168				
+%R	915	2007-09-16 00:00	2007-09-01 00:00	50.420168				
+%R	915	2007-09-23 00:00	2007-09-01 00:00	50.420168				
+%R	915	2007-09-30 00:00	2007-10-01 00:00	50.420168				
+%R	915	2007-10-07 00:00	2007-10-01 00:00	50.420168				
+%R	915	2007-10-14 00:00	2007-10-01 00:00	50.420168				
+%R	915	2007-10-21 00:00	2007-10-01 00:00	50.420168				
+%R	915	2007-10-28 00:00	2007-10-01 00:00	30.252101				
+%R	915	2007-10-28 00:00	2007-11-01 00:00	20.168067				
+%R	915	2007-11-04 00:00	2007-11-01 00:00	50.420168				
+%R	915	2007-11-11 00:00	2007-11-01 00:00	50.420168				
+%R	915	2007-11-18 00:00	2007-11-01 00:00	50.420168				
+%R	915	2007-11-25 00:00	2007-11-01 00:00	50.420168				
+%R	915	2007-12-02 00:00	2007-12-01 00:00	50.420168				
+%R	915	2007-12-09 00:00	2007-12-01 00:00	50.420168				
+%R	915	2007-12-16 00:00	2007-12-01 00:00	50.420168				
+%R	915	2007-12-23 00:00	2007-12-01 00:00	50.420168				
+%R	915	2007-12-30 00:00	2007-12-01 00:00	10.084034				
+%R	915	2007-12-30 00:00	2008-01-01 00:00	20.168067				
+%R	1032	2007-02-04 00:00	2007-02-01 00:00	55.555556				
+%R	1032	2007-02-11 00:00	2007-02-01 00:00	55.555556				
+%R	1032	2007-02-18 00:00	2007-02-01 00:00	55.555556				
+%R	1032	2007-02-25 00:00	2007-02-01 00:00	33.333333				
+%R	1032	2007-02-25 00:00	2007-03-01 00:00	22.222222				
+%R	1032	2007-03-04 00:00	2007-03-01 00:00	55.555556				
+%R	1032	2007-03-11 00:00	2007-03-01 00:00	55.555556				
+%R	1032	2007-03-18 00:00	2007-03-01 00:00	55.555556				
+%R	1032	2007-03-25 00:00	2007-03-01 00:00	55.555556				
+%R	1032	2007-04-01 00:00	2007-04-01 00:00	55.555556				
+%R	1032	2007-04-08 00:00	2007-04-01 00:00	55.555556				
+%R	1032	2007-04-15 00:00	2007-04-01 00:00	55.555556				
+%R	1032	2007-04-22 00:00	2007-04-01 00:00	55.555556				
+%R	1032	2007-04-29 00:00	2007-04-01 00:00	11.111111				
+%R	1032	2007-04-29 00:00	2007-05-01 00:00	44.444444				
+%R	1032	2007-05-06 00:00	2007-05-01 00:00	55.555556				
+%R	1032	2007-05-13 00:00	2007-05-01 00:00	22.222222				
+%T	TASKACTV
+%F	task_id	actv_code_type_id	actv_code_id	proj_id
+%R	95439	143	1511	4366
+%R	95439	147	1521	4366
+%R	95439	148	1528	4366
+%R	95439	149	1537	4366
+%R	95440	143	1511	4366
+%R	95440	147	1521	4366
+%R	95440	148	1528	4366
+%R	95440	149	1537	4366
+%R	95441	147	1519	4366
+%R	95441	148	1528	4366
+%R	95441	149	1531	4366
+%R	95442	147	1519	4366
+%R	95442	148	1528	4366
+%R	95442	149	1531	4366
+%R	95443	147	1519	4366
+%R	95443	148	1528	4366
+%R	95443	149	1531	4366
+%R	95444	147	1519	4366
+%R	95444	148	1528	4366
+%R	95444	149	1531	4366
+%R	95445	147	1521	4366
+%R	95445	148	1528	4366
+%R	95445	149	1537	4366
+%R	95446	147	1521	4366
+%R	95446	148	1528	4366
+%R	95446	149	1537	4366
+%R	95447	147	1521	4366
+%R	95447	148	1528	4366
+%R	95447	149	1537	4366
+%R	95448	147	1521	4366
+%R	95448	148	1528	4366
+%R	95448	149	1537	4366
+%R	95449	147	1521	4366
+%R	95449	148	1528	4366
+%R	95449	149	1539	4366
+%R	95450	147	1521	4366
+%R	95450	148	1528	4366
+%R	95450	149	1539	4366
+%R	95451	147	1521	4366
+%R	95451	148	1528	4366
+%R	95451	149	1539	4366
+%R	95452	147	1521	4366
+%R	95452	148	1528	4366
+%R	95452	149	1537	4366
+%R	95453	147	1521	4366
+%R	95453	148	1528	4366
+%R	95453	149	1539	4366
+%R	95454	147	1521	4366
+%R	95454	148	1528	4366
+%R	95454	149	1537	4366
+%R	95455	147	1521	4366
+%R	95455	148	1528	4366
+%R	95455	149	1537	4366
+%R	95456	147	1521	4366
+%R	95456	148	1528	4366
+%R	95456	149	1537	4366
+%R	95457	147	1521	4366
+%R	95457	148	1528	4366
+%R	95457	149	1537	4366
+%R	95458	143	1511	4366
+%R	95458	147	1521	4366
+%R	95458	148	1528	4366
+%R	95458	149	1538	4366
+%R	95459	143	1511	4366
+%R	95459	147	1521	4366
+%R	95459	148	1528	4366
+%R	95459	149	1538	4366
+%R	95460	147	1521	4366
+%R	95460	148	1528	4366
+%R	95460	149	1538	4366
+%R	95461	147	1521	4366
+%R	95461	148	1528	4366
+%R	95461	149	1538	4366
+%R	95462	147	1521	4366
+%R	95462	148	1528	4366
+%R	95462	149	1538	4366
+%R	95463	147	1519	4366
+%R	95463	148	1528	4366
+%R	95463	149	1531	4366
+%R	95464	147	1519	4366
+%R	95464	148	1528	4366
+%R	95464	149	1531	4366
+%R	95465	147	1519	4366
+%R	95465	148	1528	4366
+%R	95465	149	1531	4366
+%R	95466	143	1511	4366
+%R	95466	147	1519	4366
+%R	95466	148	1528	4366
+%R	95466	149	1531	4366
+%R	95467	147	1518	4366
+%R	95467	148	1528	4366
+%R	95467	149	1531	4366
+%R	95468	147	1519	4366
+%R	95468	148	1528	4366
+%R	95468	149	1531	4366
+%R	95469	147	1521	4366
+%R	95469	148	1528	4366
+%R	95469	149	1538	4366
+%R	95470	147	1521	4366
+%R	95470	148	1524	4366
+%R	95470	149	1539	4366
+%R	95471	147	1521	4366
+%R	95471	148	1524	4366
+%R	95471	149	1539	4366
+%R	95472	143	1511	4366
+%R	95472	147	1521	4366
+%R	95472	148	1524	4366
+%R	95472	149	1539	4366
+%R	95473	147	1521	4366
+%R	95473	148	1524	4366
+%R	95473	149	1539	4366
+%R	95474	143	1511	4366
+%R	95474	147	1521	4366
+%R	95474	148	1524	4366
+%R	95474	149	1539	4366
+%R	95475	147	1521	4366
+%R	95475	148	1524	4366
+%R	95475	149	1539	4366
+%R	95476	147	1521	4366
+%R	95476	148	1524	4366
+%R	95476	149	1539	4366
+%R	95477	147	1519	4366
+%R	95477	148	1524	4366
+%R	95477	149	1531	4366
+%R	95478	147	1519	4366
+%R	95478	148	1524	4366
+%R	95478	149	1531	4366
+%R	95479	147	1519	4366
+%R	95479	148	1524	4366
+%R	95479	149	1531	4366
+%R	95480	143	1511	4366
+%R	95480	147	1519	4366
+%R	95480	148	1524	4366
+%R	95480	149	1531	4366
+%R	95481	147	1518	4366
+%R	95481	148	1524	4366
+%R	95481	149	1531	4366
+%R	95482	147	1519	4366
+%R	95482	148	1524	4366
+%R	95482	149	1531	4366
+%R	95483	147	1521	4366
+%R	95483	148	1524	4366
+%R	95483	149	1539	4366
+%R	95484	147	1521	4366
+%R	95484	148	1524	4366
+%R	95484	149	1539	4366
+%R	95485	147	1521	4366
+%R	95485	148	1524	4366
+%R	95485	149	1539	4366
+%R	95486	147	1521	4366
+%R	95486	148	1524	4366
+%R	95486	149	1539	4366
+%R	95487	147	1518	4366
+%R	95487	148	1523	4366
+%R	95487	149	1530	4366
+%R	95488	147	1518	4366
+%R	95488	148	1523	4366
+%R	95488	149	1530	4366
+%R	95489	147	1518	4366
+%R	95489	148	1523	4366
+%R	95489	149	1530	4366
+%R	95490	147	1518	4366
+%R	95490	148	1523	4366
+%R	95490	149	1530	4366
+%R	95491	143	1511	4366
+%R	95491	147	1518	4366
+%R	95491	148	1526	4366
+%R	95491	149	1530	4366
+%R	95492	143	1511	4366
+%R	95492	147	1521	4366
+%R	95492	148	1526	4366
+%R	95492	149	1535	4366
+%R	95493	147	1521	4366
+%R	95493	148	1526	4366
+%R	95493	149	1535	4366
+%R	95494	147	1521	4366
+%R	95494	148	1526	4366
+%R	95494	149	1535	4366
+%R	95495	147	1521	4366
+%R	95495	148	1526	4366
+%R	95495	149	1535	4366
+%R	95496	147	1521	4366
+%R	95496	148	1526	4366
+%R	95496	149	1535	4366
+%R	95497	147	1521	4366
+%R	95497	148	1526	4366
+%R	95497	149	1535	4366
+%R	95498	147	1521	4366
+%R	95498	148	1526	4366
+%R	95498	149	1535	4366
+%R	95499	147	1521	4366
+%R	95499	148	1526	4366
+%R	95499	149	1535	4366
+%R	95500	143	1511	4366
+%R	95500	147	1521	4366
+%R	95500	148	1526	4366
+%R	95500	149	1535	4366
+%R	95501	147	1521	4366
+%R	95501	148	1526	4366
+%R	95501	149	1535	4366
+%R	95502	143	1511	4366
+%R	95502	147	1521	4366
+%R	95502	148	1526	4366
+%R	95502	149	1536	4366
+%R	95503	147	1521	4366
+%R	95503	148	1526	4366
+%R	95503	149	1536	4366
+%R	95504	147	1521	4366
+%R	95504	148	1526	4366
+%R	95504	149	1536	4366
+%R	95505	147	1521	4366
+%R	95505	148	1526	4366
+%R	95505	149	1536	4366
+%R	95506	147	1521	4366
+%R	95506	148	1526	4366
+%R	95506	149	1536	4366
+%R	95507	147	1521	4366
+%R	95507	148	1526	4366
+%R	95507	149	1536	4366
+%R	95508	143	1511	4366
+%R	95508	147	1521	4366
+%R	95508	148	1526	4366
+%R	95508	149	1536	4366
+%R	95509	147	1521	4366
+%R	95509	148	1526	4366
+%R	95509	149	1536	4366
+%T	TRSRCFIN
+%F	fin_dates_id	taskrsrc_id	task_id	proj_id	act_qty	act_cost
+%R	202	73010	95444	4366	65	3575.0000
+%R	202	73047	95482	4366	93	5115.0000
+%R	202	73060	95497	4366	53.333333	2933.3333
+%R	202	73061	95497	4366	53.333333	2400.0000
+%R	202	73062	95497	4366	53.333333	3200.0000
+%R	202	73063	95498	4366	105	5775.0000
+%R	202	73064	95498	4366	105	3675.0000
+%R	202	73065	95498	4366	105	4725.0000
+%R	203	73010	95444	4366	85	4675.0000
+%R	203	73030	95465	4366	1	55.0000
+%R	203	73047	95482	4366	92	5060.0000
+%R	203	73058	95495	4366	74	4070.0000
+%R	203	73059	95496	4366	57	5415.0000
+%R	203	73060	95497	4366	106.666667	5866.6667
+%R	203	73061	95497	4366	106.666667	4800.0000
+%R	203	73062	95497	4366	106.666667	6400.0000
+%R	204	73009	95443	4366	22	1210.0000
+%R	204	73010	95444	4366	50	2750.0000
+%R	204	73029	95464	4366	13	715.0000
+%R	204	73030	95465	4366	18	990.0000
+%R	204	73043	95477	4366	10	550.0000
+%R	204	73044	95478	4366	48	2640.0000
+%R	204	73045	95479	4366	16	880.0000
+%R	204	73057	95494	4366	133	9310.0000
+%R	204	73058	95495	4366	21	1155.0000
+%R	204	73059	95496	4366	30	2850.0000
+%R	205	73008	95442	4366	46	2530.0000
+%R	205	73009	95443	4366	6	330.0000
+%R	205	73028	95463	4366	45	2475.0000
+%R	205	73029	95464	4366	32	1760.0000
+%R	205	73043	95477	4366	90	4950.0000
+%R	205	73046	95481	4366	10	600.0000
+%R	205	73054	95489	4366	52	3120.0000
+%R	205	73056	95493	4366	120	8400.0000
+%R	205	73057	95494	4366	24	1680.0000
+%R	206	73031	95467	4366	160	9600.0000
+%R	206	73046	95481	4366	170	10200.0000
+%R	206	73053	95488	4366	55	3300.0000
+%R	206	73054	95489	4366	110	6600.0000
+%R	206	73055	95490	4366	17.6	1056.0000
+%R	206	73056	95493	4366	170	11900.0000
+%R	207	73052	95487	4366	56.4	3384.0000
+%R	207	73055	95490	4366	133.6	8016.0000
+%R	208	73052	95487	4366	170	10200.0000
+%R	209	73052	95487	4366	160	9600.0000
+%T	UDFVALUE
+%F	udf_type_id	fk_id	proj_id	udf_date	udf_number	udf_text	udf_code_id
+%R	129	4366	4366			UDF_G3	
+%R	130	4366	4366			UDF_G3	
+%R	131	4366	4366			UDF_G3	
+%R	132	4366	4366			UDF_G2	
+%R	135	4366	4366			UDF_G3	
+%R	161	4366	4366			UDF_G3	
+%R	462	4366	4366			UDF_G3	
+%R	463	4366	4366			UDF_G2	
+%E
